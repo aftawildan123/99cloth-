@@ -1,0 +1,516 @@
+{
+  "info": {
+    "_postman_id": "99cloth-api-collection-v1",
+    "name": "99 Cloth - Backend API",
+    "description": "Koleksi lengkap endpoint REST API Backend 99 Cloth (Auth, Publik, Chatbot, Admin Pesanan, Laporan, Pengaturan, Produk, dan Kontak).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "base_url", "value": "http://127.0.0.1:8000" }
+  ],
+  "item": [
+    {
+      "name": "1. Auth (Admin)",
+      "item": [
+        {
+          "name": "Login Admin",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    if (json.token) {",
+                  "        pm.environment.set('admin_token', json.token);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{admin_email}}\",\n  \"password\": \"{{admin_password}}\"\n}"
+            },
+            "url": "{{base_url}}/api/login"
+          }
+        },
+        {
+          "name": "Profil Admin Login",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "url": "{{base_url}}/api/user"
+          }
+        },
+        {
+          "name": "Logout Admin",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "url": "{{base_url}}/api/logout"
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Master & Publik",
+      "item": [
+        {
+          "name": "Master Produk",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "url": "{{base_url}}/api/master/products"
+          }
+        },
+        {
+          "name": "Katalog Publik (Produk, Warna, Info Situs)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "url": "{{base_url}}/api/public/catalog"
+          }
+        },
+        {
+          "name": "Detail Produk Publik (PDH)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "url": "{{base_url}}/api/public/products/PDH"
+          }
+        },
+        {
+          "name": "Checkout Web Publik",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "    const json = pm.response.json();",
+                  "    if (json.order_code) pm.environment.set('order_code', json.order_code);",
+                  "    if (json.tracking_token) pm.environment.set('tracking_token', json.tracking_token);",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customer_name\": \"Dewi Lestari\",\n  \"customer_contact\": \"081299988877\",\n  \"deadline\": \"20261228\",\n  \"pickup_time\": \"14:00\",\n  \"items\": [\n    {\n      \"product_code\": \"POLO\",\n      \"material_code\": \"COTTON_COMBED\",\n      \"color_name\": \"Navy\",\n      \"quantity\": 12,\n      \"size_mode\": \"chart\",\n      \"sizes\": { \"M\": 6, \"L\": 6 },\n      \"notes\": \"Bordir logo kiri\"\n    }\n  ]\n}"
+            },
+            "url": "{{base_url}}/api/public/orders"
+          }
+        },
+        {
+          "name": "Lacak Pesanan (by order_code)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "url": "{{base_url}}/api/public/track?order_code={{order_code}}"
+          }
+        },
+        {
+          "name": "Lacak Pesanan (by tracking_token)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "url": "{{base_url}}/api/public/track/{{tracking_token}}"
+          }
+        },
+        {
+          "name": "Kirim Pesan Kontak",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Hendra\",\n  \"contact\": \"081300011122\",\n  \"message\": \"Halo, mau tanya estimasi harga 50 kaos.\"\n}"
+            },
+            "url": "{{base_url}}/api/public/contact"
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Chatbot & Draf",
+      "item": [
+        {
+          "name": "Cek Kesehatan Chatbot (FastAPI)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Accept", "value": "application/json" }],
+            "url": "{{base_url}}/api/chat/health"
+          }
+        },
+        {
+          "name": "Kirim Pesan Chat (Gateway)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"session_id\": \"postman-sess-001\",\n  \"text\": \"Halo, saya mau pesan kaos cotton combed 20 pcs\"\n}"
+            },
+            "url": "{{base_url}}/api/chat"
+          }
+        },
+        {
+          "name": "Simpan Draf Chatbot (X-API-Key)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "X-API-Key", "value": "{{chatbot_api_key}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"draft_id\": \"11111111-2222-3333-4444-555555555555\",\n  \"customer_name\": \"Rudi Hartono\",\n  \"order_date\": \"20261208\",\n  \"deadline\": \"20261229\",\n  \"raw_message\": \"Pesan 3 jaket baby canvas\",\n  \"items\": [\n    {\n      \"product_code\": \"JAKET\",\n      \"material_code\": \"BABY_CANVAS\",\n      \"color_name\": \"Hitam\",\n      \"quantity\": 3,\n      \"size_mode\": \"chart\",\n      \"sizes\": { \"L\": 3 }\n    }\n  ]\n}"
+            },
+            "url": "{{base_url}}/api/orders/draft"
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Admin - Pesanan & Status",
+      "item": [
+        {
+          "name": "Daftar Pesanan (Search & Filter)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "url": "{{base_url}}/api/orders?page=1&per_page=15"
+          }
+        },
+        {
+          "name": "Buat Pesanan Manual",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "    const json = pm.response.json();",
+                  "    if (json.data && json.data.id) {",
+                  "        pm.environment.set('order_id', String(json.data.id));",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customer_name\": \"Budi Santoso\",\n  \"customer_contact\": \"081234567890\",\n  \"pic_name\": \"Admin Budi\",\n  \"order_date\": \"20261208\",\n  \"deadline\": \"20261225\",\n  \"total_payment\": 1000000,\n  \"down_payment\": 0,\n  \"items\": [\n    {\n      \"product_code\": \"KAOS\",\n      \"material_code\": \"COTTON_COMBED\",\n      \"color_name\": \"Hitam\",\n      \"quantity\": 10,\n      \"size_mode\": \"chart\",\n      \"sizes\": { \"M\": 5, \"2XL\": 5 },\n      \"unit_price_estimate\": 75000\n    },\n    {\n      \"product_code\": \"LANYARD\",\n      \"quantity\": 10,\n      \"size_mode\": \"none\"\n    },\n    {\n      \"product_code\": \"ID_CARD\",\n      \"quantity\": 10,\n      \"size_mode\": \"custom\",\n      \"custom_spec\": { \"width_cm\": 8.6, \"height_cm\": 5.4 }\n    }\n  ]\n}"
+            },
+            "url": "{{base_url}}/api/orders"
+          }
+        },
+        {
+          "name": "Detail Pesanan",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "url": "{{base_url}}/api/orders/{{order_id}}"
+          }
+        },
+        {
+          "name": "Edit Pesanan",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customer_name\": \"Budi Santoso (Updated)\",\n  \"customer_contact\": \"081234567890\",\n  \"order_date\": \"20261208\",\n  \"deadline\": \"20261226\",\n  \"total_payment\": 1000000,\n  \"items\": [\n    {\n      \"product_code\": \"KAOS\",\n      \"material_code\": \"COTTON_COMBED\",\n      \"color_name\": \"Navy\",\n      \"quantity\": 10,\n      \"size_mode\": \"chart\",\n      \"sizes\": { \"L\": 10 },\n      \"unit_price_estimate\": 100000\n    }\n  ]\n}"
+            },
+            "url": "{{base_url}}/api/orders/{{order_id}}"
+          }
+        },
+        {
+          "name": "Update Status -> konsultasi",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"konsultasi\",\n  \"note\": \"Mulai konsultasi dengan pelanggan\"\n}"
+            },
+            "url": "{{base_url}}/api/orders/{{order_id}}/status"
+          }
+        },
+        {
+          "name": "Update Status -> menunggu_dp",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"menunggu_dp\",\n  \"note\": \"Menunggu transfer DP minimal 50%\"\n}"
+            },
+            "url": "{{base_url}}/api/orders/{{order_id}}/status"
+          }
+        },
+        {
+          "name": "Update Status -> desain (DP >= 50%)",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"desain\",\n  \"down_payment\": 500000,\n  \"total_payment\": 1000000,\n  \"note\": \"DP 50% diterima, masuk proses desain\"\n}"
+            },
+            "url": "{{base_url}}/api/orders/{{order_id}}/status"
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Admin - Laporan & Ekspor CSV",
+      "item": [
+        {
+          "name": "Ringkasan Laporan",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "url": "{{base_url}}/api/reports/summary"
+          }
+        },
+        {
+          "name": "Ringkasan Laporan (Filter Tahun 2024)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "url": "{{base_url}}/api/reports/summary?start_date=20240101&end_date=20241231"
+          }
+        },
+        {
+          "name": "Ekspor Laporan CSV",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "url": "{{base_url}}/api/reports/export?status=selesai"
+          }
+        }
+      ]
+    },
+    {
+      "name": "6. Admin - Pengaturan, Produk & Kontak",
+      "item": [
+        {
+          "name": "Lihat Pengaturan Situs",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "url": "{{base_url}}/api/admin/settings"
+          }
+        },
+        {
+          "name": "Update Pengaturan Situs",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"settings\": {\n    \"tagline\": \"Konveksi Custom Berkualitas & Tepat Waktu\",\n    \"whatsapp\": \"0812-3456-7890\"\n  }\n}"
+            },
+            "url": "{{base_url}}/api/admin/settings"
+          }
+        },
+        {
+          "name": "Daftar Produk (Admin)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "url": "{{base_url}}/api/admin/products"
+          }
+        },
+        {
+          "name": "Tambah Produk Baru",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 201) {",
+                  "    const json = pm.response.json();",
+                  "    if (json.data && json.data.id) {",
+                  "        pm.environment.set('product_id', String(json.data.id));",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"code\": \"TOPI_CUSTOM\",\n  \"name\": \"Topi Custom\",\n  \"category\": \"Merchandise\",\n  \"size_mode\": \"none\",\n  \"description\": \"Topi bordir custom acara & komunitas\"\n}"
+            },
+            "url": "{{base_url}}/api/admin/products"
+          }
+        },
+        {
+          "name": "Edit Produk",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Content-Type", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Topi Bordir Custom\",\n  \"description\": \"Topi bordir custom premium\"\n}"
+            },
+            "url": "{{base_url}}/api/admin/products/{{product_id}}"
+          }
+        },
+        {
+          "name": "Toggle Aktif/Nonaktif Produk",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "url": "{{base_url}}/api/admin/products/{{product_id}}/toggle"
+          }
+        },
+        {
+          "name": "Daftar Pesan Masuk",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const json = pm.response.json();",
+                  "    if (json.data && json.data.length > 0) {",
+                  "        pm.environment.set('contact_id', String(json.data[0].id));",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "url": "{{base_url}}/api/admin/contacts"
+          }
+        },
+        {
+          "name": "Tandai Pesan Sudah Dibaca",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "url": "{{base_url}}/api/admin/contacts/{{contact_id}}/read"
+          }
+        },
+        {
+          "name": "Hapus Pesan Masuk",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              { "key": "Accept", "value": "application/json" },
+              { "key": "Authorization", "value": "Bearer {{admin_token}}" }
+            ],
+            "url": "{{base_url}}/api/admin/contacts/{{contact_id}}"
+          }
+        }
+      ]
+    }
+  ]
+}

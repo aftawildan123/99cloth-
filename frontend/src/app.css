@@ -1,0 +1,327 @@
+@import "tailwindcss";
+
+@theme {
+  /* Konveksi 99 Vibrant Bright Theme (Company Profile: Periwinkle Light Canvas + Royal Navy + Vibrant Magenta + Soft Blush) */
+  --color-bg:         #eef1fb;
+  --color-surface:    #ffffff;
+  --color-line:       #cfd7f0;
+  --color-text:       #1a2154;
+  --color-muted:      #4f5988;
+  --color-accent:     #e03a8f;
+  --color-accent-ink: #ffffff;
+  --color-paper:      #fceef6;
+  --color-paper-ink:  #1a2154;
+
+  /* Status (kontras tinggi di latar cerah) */
+  --color-success:    #15803d;
+  --color-warning:    #b45309;
+  --color-danger:     #dc2626;
+  --color-info:       #2563eb;
+
+  /* Tipografi */
+  --font-display: "Bebas Neue", "Oswald", Impact, sans-serif;
+  --font-sans:    "Poppins", system-ui, sans-serif;
+  --font-mono:    "Space Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Latar halus dengan aura warna brand Konveksi 99 (COMPANY.pdf) */
+body {
+  background-color: var(--color-bg);
+  background-image:
+    radial-gradient(650px circle at 100% 0%, color-mix(in srgb, var(--color-accent) 13%, transparent), transparent 60%),
+    radial-gradient(600px circle at 0% 100%, color-mix(in srgb, var(--color-text) 9%, transparent), transparent 60%);
+  background-attachment: fixed;
+  color: var(--color-text);
+}
+
+.brand-hero {
+  background-color: var(--color-bg);
+  background-image:
+    radial-gradient(720px circle at 88% 18%, color-mix(in srgb, var(--color-accent) 22%, transparent), transparent 58%),
+    radial-gradient(640px circle at 8% 85%, color-mix(in srgb, var(--color-info) 16%, transparent), transparent 55%),
+    linear-gradient(to right, color-mix(in srgb, var(--color-text) 6%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--color-text) 6%, transparent) 1px, transparent 1px);
+  background-size: auto, auto, 36px 36px, 36px 36px;
+}
+
+.brand-accent-bar {
+  background: linear-gradient(90deg, var(--color-text) 0%, var(--color-info) 45%, var(--color-accent) 100%);
+}
+
+/* Panel Royal Navy khas COMPANY.pdf (Header, Footer, Sidebar Admin) */
+.brand-navy-panel {
+  background-color: var(--color-text);
+  background-image: linear-gradient(
+    160deg,
+    var(--color-text) 0%,
+    color-mix(in srgb, var(--color-text) 82%, var(--color-info)) 55%,
+    color-mix(in srgb, var(--color-text) 78%, var(--color-accent)) 100%
+  );
+}
+
+/* Kanvas berwarna lembut untuk bingkai foto produk agar tidak polos */
+.brand-card-canvas {
+  background-color: var(--color-bg);
+  background-image: linear-gradient(
+    145deg,
+    color-mix(in srgb, var(--color-info) 12%, var(--color-surface)) 0%,
+    var(--color-surface) 52%,
+    color-mix(in srgb, var(--color-accent) 14%, var(--color-surface)) 100%
+  );
+}
+
+/* Efek Liquid Glass oval (pill) untuk navigasi header */
+.nav-glass-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  padding: 0.45rem 1rem;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease,
+    box-shadow 0.2s ease, transform 0.16s ease;
+}
+
+.nav-glass-link:hover {
+  background: color-mix(in srgb, var(--color-surface) 12%, transparent);
+  border-color: color-mix(in srgb, var(--color-surface) 24%, transparent);
+  backdrop-filter: blur(10px) saturate(140%);
+  -webkit-backdrop-filter: blur(10px) saturate(140%);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--color-surface) 30%, transparent);
+}
+
+.nav-glass-link:active {
+  transform: scale(0.97);
+}
+
+.nav-glass-active {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--color-surface) 24%, transparent) 0%,
+    color-mix(in srgb, var(--color-accent) 34%, transparent) 100%
+  );
+  border-color: color-mix(in srgb, var(--color-surface) 42%, transparent);
+  color: var(--color-surface) !important;
+  backdrop-filter: blur(14px) saturate(170%);
+  -webkit-backdrop-filter: blur(14px) saturate(170%);
+  box-shadow:
+    inset 0 1px 1.5px color-mix(in srgb, var(--color-surface) 60%, transparent),
+    inset 0 -1px 2px color-mix(in srgb, var(--color-accent) 30%, transparent),
+    0 6px 18px -6px color-mix(in srgb, var(--color-accent) 55%, transparent);
+}
+
+/* Tombol melayang Tanya AI (Liquid Glass Navy–Magenta) */
+.chat-fab {
+  background: linear-gradient(
+    135deg,
+    var(--color-text) 0%,
+    color-mix(in srgb, var(--color-text) 38%, var(--color-accent)) 55%,
+    var(--color-accent) 100%
+  );
+  color: var(--color-accent-ink);
+  border: 1px solid color-mix(in srgb, var(--color-surface) 38%, transparent);
+  box-shadow:
+    inset 0 1px 1.5px color-mix(in srgb, var(--color-surface) 50%, transparent),
+    0 12px 28px -6px color-mix(in srgb, var(--color-accent) 58%, transparent),
+    0 6px 14px -4px color-mix(in srgb, var(--color-text) 38%, transparent);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.chat-fab:hover {
+  transform: translateY(-3px) scale(1.02);
+  filter: brightness(1.06);
+  box-shadow:
+    inset 0 1px 2px color-mix(in srgb, var(--color-surface) 65%, transparent),
+    0 16px 32px -6px color-mix(in srgb, var(--color-accent) 68%, transparent),
+    0 8px 18px -4px color-mix(in srgb, var(--color-text) 42%, transparent);
+}
+
+.chat-fab:active {
+  transform: translateY(0) scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chat-fab {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+/* Kedalaman halus untuk kartu & panel di latar cerah */
+.bg-surface {
+  box-shadow: 0 4px 20px -8px color-mix(in srgb, var(--color-text) 12%, transparent);
+}
+
+/* Tombol & status interaktif */
+.btn {
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease,
+    border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+  opacity: 0.5;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-accent) 0%, color-mix(in srgb, var(--color-accent) 82%, var(--color-text)) 100%);
+  color: var(--color-accent-ink);
+  box-shadow: 0 6px 16px -6px color-mix(in srgb, var(--color-accent) 55%, transparent);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--color-text);
+  color: var(--color-accent-ink);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px -6px color-mix(in srgb, var(--color-text) 45%, transparent);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.btn-ghost {
+  border: 1px solid var(--color-line);
+  color: var(--color-text);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+.btn-on-accent {
+  background: var(--color-text);
+  color: var(--color-accent-ink);
+}
+
+.btn-on-accent:hover:not(:disabled) {
+  background: var(--color-surface);
+  color: var(--color-text);
+  transform: translateY(-2px);
+}
+
+.btn-on-accent-ghost {
+  border: 1px solid var(--color-accent-ink);
+  color: var(--color-accent-ink);
+}
+
+.btn-on-accent-ghost:hover:not(:disabled) {
+  background: var(--color-accent-ink);
+  color: var(--color-text);
+  transform: translateY(-2px);
+}
+
+.on-paper .btn-primary {
+  background: var(--color-paper-ink);
+  color: var(--color-accent-ink);
+}
+
+.on-paper .btn-primary:hover:not(:disabled) {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+/* Ticker berjalan ke arah kiri tanpa celah */
+.ticker {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  animation: ticker-left 45s linear infinite;
+}
+
+.ticker-group {
+  display: flex;
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ticker-group li {
+  white-space: nowrap;
+  padding-right: 2.5rem;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.15em;
+}
+
+.ticker-dot {
+  margin-left: 2.5rem;
+  color: var(--color-accent);
+}
+
+@keyframes ticker-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.ticker:hover .ticker-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: ticker-left 90s linear infinite;
+  }
+  .product-card-img {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Cetak Nota Digital (bersih di kertas putih) */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  .digital-receipt-printable,
+  .digital-receipt-printable * {
+    visibility: visible !important;
+  }
+  .digital-receipt-printable {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 24px !important;
+    background: #ffffff !important;
+    color: #1a1d42 !important;
+    border: none !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
