@@ -1,66 +1,172 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 99 Cloth Surabaya — Sistem Pemesanan, Chatbot & Analitik Konveksi
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Platform web full-stack terintegrasi untuk **UMKM 99 Cloth (Cabang Surabaya)** yang menggantikan pencatatan pesanan manual dengan katalog produk custom, formulir pemesanan, pelacakan status produksi, asisten **Chatbot AI**, dashboard admin, serta analitik pesanan dan ekspor dataset Data Science.
 
-## About Laravel
+## Tautan Live & Dokumentasi
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+| Layanan | Tautan |
+| --- | --- |
+| **Aplikasi Web (Frontend)** | https://nine9cloth-frontend.onrender.com |
+| **Backend REST API (Laravel)** | https://nine9cloth.onrender.com (`/up` untuk healthcheck) |
+| **Layanan API Chatbot** | https://capstone-1vqd.onrender.com/ (`/health` & `/docs`) |
+| **Repositori Chatbot** | https://github.com/dhnn05/Capstone |
+| **Notebook Analisis Data Science** | https://colab.research.google.com/drive/1Dppk2B_l7LegfsqaHhEs437MzFSFCos5?usp=sharing |
+| **Dokumentasi API (Postman)** | [`docs/postman/`](docs/postman/) |
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+> **Catatan Free Tier:** Layanan di Render Free Tier akan *sleep* setelah ~15 menit tidak aktif, sehingga akses pertama bisa memakan waktu **30–60 detik** untuk bangun kembali.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## Fitur Utama
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### Sisi Pembeli (Publik)
+- **Beranda & Ticker Produk** (`/`): ringkasan layanan, langkah pemesanan, ticker berjalan kontinu, dan pencarian cepat kode pesanan.
+- **Katalog Produk Custom** (`/katalog`, `/katalog/:code`): menampilkan **13 kategori produk** lengkap dengan foto, deskripsi, galeri varian (`JAKET`, `PDH`), pilihan bahan, warna, tabel ukuran (`size chart`), serta panduan ukuran desain Lanyard & ID Card.
+- **Formulir Pemesanan Custom** (`/pesan`): pilih produk, bahan, warna, ukuran standar/custom, jadwal pengambilan, dan unggah contoh desain (JPG/PNG/WEBP, maks **5 MB** per file, hingga 5 gambar).
+- **Kode Pesanan Berurutan (`ORD-YYYY-NNNN`)**: semua pesanan dari web, input manual admin, maupun chatbot otomatis menggunakan format yang konsisten dan unik per tahun.
+- **Pelacakan Pesanan & Nota Digital** (`/lacak`): pantau progres produksi, foto hasil produksi, dan nota digital tanpa membocorkan informasi kontak pribadi.
+- **Panduan Pemesanan** (`/cara-pesan`) & **Kontak** (`/kontak`).
+- **Chatbot AI Pemesanan** (`/chatbot` & widget **Tanya AI**): diakses aman melalui proxy backend (`/api/chat`) tanpa mengekspos API key ke browser.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### Sisi Admin (`/admin`)
+- **Dashboard & Analitik Dataset Hidup**:
+  - 4 kartu operasional real-time + pesanan terbaru.
+  - 6 kartu KPI analitik DS: Total Pesanan, Total Pcs, Total Omzet, **Rata-rata Transaksi**, Ketepatan Waktu (%), dan Rata-rata Durasi.
+  - Grafik **Tren Pesanan & Omzet** dengan mode **Lintas Tahun** (jeda bulan kosong), **Per Bulan**, dan **Per Tahun**.
+  - Grafik produk terlaris, ring ketepatan waktu, komposisi pelanggan (`BEM` / `HMP` / `Lainnya`), 10 pelanggan teratas, **7 interval distribusi durasi pengerjaan**, dan tabel **10 pesanan dengan durasi terlama**.
+  - Filter lengkap: Sumber Data, Tahun, **Bulan**, Produk, **Ketepatan Waktu**, dan Tipe Pelanggan.
+- **Export CSV Siap Pakai untuk DS / Streamlit** (menu **`Unduh CSV ▾`**):
+  - `order_final.csv` — 1 baris per pesanan unik, UTF-8 pemisah koma (`,`).
+  - `order_item_final.csv` — 1 baris per item, UTF-8 pemisah koma (`,`).
+  - `dataset_final.csv` — gabungan pesanan & item, format Excel (`;`).
+  - Opsi centang **`Samarkan nama pelanggan`** untuk kebutuhan pengujian & privasi MVP.
+- **Manajemen Pesanan** (`/admin/pesanan`): tambah pesanan manual, ubah status berurutan (atau batalkan), atur jadwal ambil, unggah/hapus foto produksi (maks **5 MB**), dan cetak nota digital.
+- **Master Data & Operasional**: Produk (`/admin/produk`), Bahan (`/admin/bahan`), Warna (`/admin/warna`), Ukuran (`/admin/ukuran`), Riwayat Chatbot (`/admin/chatbot`), Laporan (`/admin/laporan`), dan Pengaturan Situs (`/admin/pengaturan`).
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+> **Akses Akun Admin Demo:** Dashboard `/admin` memerlukan login Sanctum. Jangan cantumkan kredensial pada repositori publik — akses akun demo diberikan melalui kanal terbatas kepada asesor/PIC tim.
 
-## Agentic Development
+---
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## Arsitektur & Teknologi
+
+| Komponen | Teknologi |
+| --- | --- |
+| **Frontend** | React 19, Vite 8, React Router 7, Tailwind CSS v4, Nginx (Docker) |
+| **Backend** | Laravel 13 (PHP 8.3/8.4), Laravel Sanctum, FormRequest Validation |
+| **Database** | MySQL / MariaDB (produksi: **TiDB Cloud Starter** dengan TLS) |
+| **Deployment** | Render Free Tier (2 Docker Web Services: `frontend` & `backend`) |
+| **Integrasi AI** | Proxy backend `/api/chat` → layanan FastAPI Chatbot (`chatbot/`) |
+
+### Struktur Direktori
+
+```text
+99cloth-backend-main/
+├── backend/              # Laravel 13 REST API, migrasi, tests, Dockerfile
+│   ├── app/              # Controllers, Models, Services, Requests, Resources
+│   ├── config/           # Konfigurasi app, database, services (chatbot)
+│   ├── database/         # Migrations & Seeders
+│   ├── docker/           # Nginx config & entrypoint script
+│   ├── storage/app/public/products/  # 18 foto katalog produk (13/13 produk)
+│   └── tests/Feature/    # Pengujian otomatis PHPUnit
+├── frontend/             # React + Vite + Tailwind CSS SPA, Nginx, Dockerfile
+│   └── src/              # Pages (public & admin), components, layouts, lib
+├── chatbot/              # Layanan/prototipe chatbot FastAPI (Python)
+├── docs/postman/         # Koleksi Postman & panduan uji API
+└── docker-compose.yml    # Orkestrasi lokal (frontend, backend, mysql)
+```
+
+---
+
+## Cara Menjalankan di Lokal
+
+### Opsi 1 — Docker Compose (Direkomendasikan)
+
+Pastikan **Docker Desktop** sudah berjalan (`Engine running`), lalu dari folder root proyek:
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+docker compose up -d --build
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+- **Frontend:** http://localhost:8080
+- **Backend API:** http://localhost:8000 (`/up` untuk healthcheck)
+- **MySQL:** container `99cloth-mysql` (database default `cloth99`)
 
-## Contributing
+Untuk menghentikan / menjalankan kembali (tanpa menghapus data volume):
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+```bash
+docker compose stop
+docker compose start
+```
 
-## Code of Conduct
+> **Peringatan:** Jangan gunakan `docker compose down -v` karena flag `-v` akan menghapus volume database (`mysql_data`) dan file upload (`backend_storage`).
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Jika memulai dari database kosong, jalankan seeder dan rebuild analitik:
 
-## Security Vulnerabilities
+```bash
+docker exec 99cloth-backend php artisan db:seed --force
+docker exec 99cloth-backend php artisan dataset:rebuild-aktif
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### Opsi 2 — Manual (XAMPP / PHP + Node.js)
 
-## License
+**1. Backend (`backend/`):**
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-
-## Catatan Operasional (Upload Desain)
-
-Pastikan symbolic link storage sudah dibuat agar file desain dan gambar produk di disk `public` dapat diakses melalui `/storage/...`:
-
-```sh
+```bash
+cd backend
+cp .env.example .env
+composer install
+php artisan key:generate
+# Sesuaikan DB_HOST, DB_PORT, DB_DATABASE, DB_USERNAME, DB_PASSWORD di .env
+# (Opsional) isi CHATBOT_BASE_URL dan CHATBOT_API_KEY
+php artisan migrate
 php artisan storage:link
+php artisan db:seed
+php artisan dataset:rebuild-aktif
+php artisan serve
 ```
+
+**2. Frontend (`frontend/`):**
+
+```bash
+cd frontend
+npm ci
+npm run dev
+```
+
+Frontend akan berjalan di **http://localhost:5173** dan otomatis mem-proxy `/api` serta `/storage` ke `http://127.0.0.1:8000` (dapat diubah lewat env OS `VITE_API_PROXY`).
+
+---
+
+## Pengujian
+
+### Automated Test Backend (PHPUnit)
+
+```bash
+cd backend
+php artisan test --filter="PublicEndpointsTest|ChatbotIntegrationTest|OrderDesignUploadTest"
+php artisan test --filter="DatasetAndAnalyticsTest"
+```
+
+### Build Produksi Frontend
+
+```bash
+cd frontend
+npm run build
+```
+
+### Uji API dengan Postman
+Import file koleksi dan environment dari folder [`docs/postman/`](docs/postman/) lalu ikuti langkah di [`docs/postman/PANDUAN_POSTMAN.md`](docs/postman/PANDUAN_POSTMAN.md).
+
+---
+
+## Deployment (Render + TiDB Cloud — Free Tier)
+
+1. **Database:** Buat cluster **TiDB Cloud Starter** (MySQL-compatible), buat database `cloth99`, dan catat host/port/user/password.
+2. **Backend (Render Web Service — Docker):**
+   - Root Directory: `backend`, Runtime: `Docker`, Plan: `Free`.
+   - Set env wajib: `APP_ENV=production`, `APP_DEBUG=false`, `APP_KEY`, `APP_URL`, `FRONTEND_ORIGINS`, `LOG_CHANNEL=stderr`, `PORT=8000`, `DB_CONNECTION=mysql`, `DB_HOST`, `DB_PORT=4000`, `DB_DATABASE=cloth99`, `DB_USERNAME`, `DB_PASSWORD`, `MYSQL_ATTR_SSL_CA=/etc/ssl/certs/ca-certificates.crt`, `RUN_MIGRATIONS=true`, `CHATBOT_BASE_URL`, `CHATBOT_API_KEY`.
+3. **Frontend (Render Web Service — Docker):**
+   - Root Directory: `frontend`, Runtime: `Docker`, Plan: `Free`.
+   - Set env: `PORT=80` dan `BACKEND_URL=https://<url-backend>.onrender.com` (tanpa `/` di akhir).
+
+> **Catatan keamanan & penyimpanan:** Jangan pernah melakukan commit file `.env`, password, atau API key ke repositori. Pada Render Free Tier tidak tersedia *persistent disk*, sehingga file upload **baru** (desain/foto produksi) bersifat sementara saat container restart/redeploy, sedangkan 13 foto katalog utama sudah ikut tersimpan permanen di repositori.
