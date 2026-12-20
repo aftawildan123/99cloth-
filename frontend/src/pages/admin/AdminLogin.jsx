@@ -57,15 +57,16 @@ export default function AdminLogin() {
 
           <div>
             <label htmlFor="admin-email" className="block text-xs font-semibold text-text mb-1">
-              Email
+              Email / Username
             </label>
             <input
               id="admin-email"
-              type="email"
+              type="text"
+              autoComplete="username"
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admin@99cloth.local"
+              placeholder="admin"
               className="w-full px-3.5 py-2.5 rounded-xl border border-line bg-bg text-text placeholder:text-muted text-sm focus:outline-none focus:border-accent"
             />
           </div>

@@ -21,7 +21,13 @@ class AuthController extends Controller
     {
         $credentials = $request->validated();
 
-        $user = User::query()->where('email', $credentials['email'])->first();
+        $identifier = trim((string) $credentials['email']);
+
+        $user = User::query()->where('email', $identifier)->first();
+
+        if (! $user && strcasecmp($identifier, 'admin') === 0) {
+            $user = User::query()->where('email', 'admin@99cloth.local')->first();
+        }
 
         if (! $user || ! Hash::check($credentials['password'], $user->password)) {
             return response()->json([
