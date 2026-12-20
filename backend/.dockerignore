@@ -11,4 +11,6 @@ public/storage
 .phpunit.result.cache
 *.log
 *.sqlite
-docs
+docs/*
+!docs/KODE WARNA/
+!docs/KODE WARNA/*.pdf
