@@ -1,0 +1,623 @@
+{
+  "_catatan": "Data diambil dari company profile dan size chart UMKM. Produk dengan sizes_confirmed=false belum punya size chart dari UMKM, jadi ukurannya sementara.",
+  "store": {
+    "minimum_deposit_percent": 70,
+    "price_note": "Harga per pcs tergantung bahan, jumlah, ukuran, serta jumlah dan jenis sablon atau bordir. Kirim rinciannya dan gambaran desain ke admin untuk penawaran, misalnya kaos Cotton Combed 30s dengan sablon satu titik.",
+    "design_note": "Admin menyiapkan nota dan order report yang memuat gambar, data ukuran, dan kain. Produksi dimulai setelah pelanggan menyetujui desain (ACC).",
+    "shipping_note": "Kami melayani pengiriman ke seluruh Indonesia, termasuk luar kota dan luar pulau, melalui JNE, J&T, SiCepat, kargo, dan ekspedisi lainnya. Untuk pesanan besar kami menyarankan kargo agar lebih hemat. Ongkos kirim gratis untuk tujuan di Pulau Jawa. Untuk luar Jawa, kirim alamat tujuan ke admin agar ongkir dapat dikonfirmasi.",
+    "lead_time_note": "Estimasi produksi 20–30 hari kerja setelah DP diterima dan desain disetujui. Waktu aktual bergantung pada jumlah pesanan, kerumitan desain dan antrean produksi.",
+    "minimum_order_note": "Minimal order 12 pcs per desain atau model. Ukuran boleh dicampur, termasuk S sampai 5XL dan ukuran custom. Untuk sampel satuan, konsultasikan dulu dengan admin.",
+    "sales_summary": {}
+  },
+  "products": [
+    {
+      "code": "KAOS",
+      "name": "Kaos",
+      "aliases": [
+        "kaos",
+        "t-shirt",
+        "tshirt",
+        "t shirt",
+        "oblong",
+        "kaus"
+      ],
+      "size_mode": "chart",
+      "size_chart": "KAOS",
+      "allowed_sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "5XL"
+      ],
+      "sizes_confirmed": true,
+      "materials": [
+        {
+          "code": "COTTON_COMBED",
+          "name": "Cotton Combed",
+          "aliases": [
+            "cotton combed",
+            "combed",
+            "cotton"
+          ]
+        },
+        {
+          "code": "COTTON_COMBED_20S",
+          "name": "Cotton Combed 20s",
+          "aliases": [
+            "cotton combed 20s",
+            "combed 20s",
+            "20s"
+          ]
+        },
+        {
+          "code": "COTTON_COMBED_24S",
+          "name": "Cotton Combed 24s",
+          "aliases": [
+            "cotton combed 24s",
+            "combed 24s",
+            "24s"
+          ]
+        },
+        {
+          "code": "COTTON_COMBED_30S",
+          "name": "Cotton Combed 30s",
+          "aliases": [
+            "cotton combed 30s",
+            "combed 30s",
+            "30s"
+          ]
+        },
+        {
+          "code": "COTTON_BAMBOO",
+          "name": "Cotton Bamboo",
+          "aliases": [
+            "cotton bamboo",
+            "bamboo"
+          ]
+        },
+        {
+          "code": "PE",
+          "name": "PE",
+          "aliases": [
+            "pe"
+          ]
+        },
+        {
+          "code": "TC",
+          "name": "TC",
+          "aliases": [
+            "tc"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "JAKET",
+      "name": "Jaket / Hoodie",
+      "aliases": [
+        "jaket",
+        "jacket",
+        "hoodie",
+        "bomber"
+      ],
+      "size_mode": "chart",
+      "size_chart": null,
+      "allowed_sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "5XL"
+      ],
+      "sizes_confirmed": false,
+      "materials": [
+        {
+          "code": "FLEECE_COTTON",
+          "name": "Fleece",
+          "aliases": [
+            "fleece",
+            "fleece cotton"
+          ]
+        },
+        {
+          "code": "BABY_TERRY",
+          "name": "Baby Terry",
+          "aliases": [
+            "baby terry",
+            "babyterry"
+          ]
+        },
+        {
+          "code": "TASLAN",
+          "name": "Taslan",
+          "aliases": [
+            "taslan"
+          ]
+        },
+        {
+          "code": "PARASUT",
+          "name": "Parasut",
+          "aliases": [
+            "parasut"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "JERSEY",
+      "name": "Jersey",
+      "aliases": [
+        "jersey",
+        "jersi"
+      ],
+      "size_mode": "chart",
+      "size_chart": "JERSEY",
+      "allowed_sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "5XL"
+      ],
+      "sizes_confirmed": true,
+      "materials": [
+        {
+          "code": "DRYFIT",
+          "name": "Dryfit",
+          "aliases": [
+            "dryfit",
+            "dry fit"
+          ]
+        },
+        {
+          "code": "UV_MILANO",
+          "name": "Milano",
+          "aliases": [
+            "milano",
+            "dryfit milano",
+            "uv milano"
+          ]
+        },
+        {
+          "code": "DRYFIT_BENZEMA",
+          "name": "Benzema",
+          "aliases": [
+            "benzema",
+            "dryfit benzema"
+          ]
+        },
+        {
+          "code": "DRYFIT_EMBOS_PRO",
+          "name": "Emboss",
+          "aliases": [
+            "emboss",
+            "embos",
+            "dryfit emboss",
+            "dryfit embos"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "PDH",
+      "name": "PDH/PDL/Vest",
+      "aliases": [
+        "pdh",
+        "pdl",
+        "vest",
+        "rompi"
+      ],
+      "size_mode": "chart",
+      "size_chart": "KEMEJA_PDH",
+      "allowed_sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "5XL"
+      ],
+      "sizes_confirmed": true,
+      "materials": [
+        {
+          "code": "AMERICAN_DRILL",
+          "name": "American Drill",
+          "aliases": [
+            "american drill",
+            "american"
+          ]
+        },
+        {
+          "code": "NAGATA_DRILL",
+          "name": "Nagata Drill",
+          "aliases": [
+            "nagata drill",
+            "nagata"
+          ]
+        },
+        {
+          "code": "JAPAN_DRILL",
+          "name": "Japan Drill",
+          "aliases": [
+            "japan drill",
+            "japan"
+          ]
+        },
+        {
+          "code": "OXFORD",
+          "name": "Oxford",
+          "aliases": [
+            "oxford"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SERAGAM",
+      "name": "Kemeja / Seragam kerja atau sekolah",
+      "aliases": [
+        "seragam",
+        "kemeja",
+        "baju kerja"
+      ],
+      "size_mode": "chart",
+      "size_chart": "KEMEJA_PDH",
+      "allowed_sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "5XL"
+      ],
+      "sizes_confirmed": false,
+      "materials": [
+        {
+          "code": "AMERICAN_DRILL",
+          "name": "American Drill",
+          "aliases": [
+            "american drill",
+            "american"
+          ]
+        },
+        {
+          "code": "NAGATA_DRILL",
+          "name": "Nagata Drill",
+          "aliases": [
+            "nagata drill",
+            "nagata"
+          ]
+        },
+        {
+          "code": "JAPAN_DRILL",
+          "name": "Japan Drill",
+          "aliases": [
+            "japan drill",
+            "japan"
+          ]
+        },
+        {
+          "code": "OXFORD",
+          "name": "Oxford",
+          "aliases": [
+            "oxford"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ALMAMATER",
+      "name": "Almamater",
+      "aliases": [
+        "almamater",
+        "jas almamater",
+        "blazer"
+      ],
+      "size_mode": "chart",
+      "size_chart": null,
+      "allowed_sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "5XL"
+      ],
+      "sizes_confirmed": false,
+      "materials": [
+        {
+          "code": "CLASSMODA",
+          "name": "Classmoda",
+          "aliases": [
+            "classmoda"
+          ]
+        },
+        {
+          "code": "MAXISTYLE",
+          "name": "Maxistyle",
+          "aliases": [
+            "maxistyle"
+          ]
+        },
+        {
+          "code": "PORTOFINO",
+          "name": "Portofino",
+          "aliases": [
+            "portofino"
+          ]
+        },
+        {
+          "code": "DRILL",
+          "name": "Drill",
+          "aliases": [
+            "drill"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CATTLEPACK",
+      "name": "Cattlepack",
+      "aliases": [
+        "cattlepack",
+        "wearpack",
+        "coverall"
+      ],
+      "size_mode": "chart",
+      "size_chart": null,
+      "allowed_sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "5XL"
+      ],
+      "sizes_confirmed": false,
+      "materials": [
+        {
+          "code": "RIPSTOP",
+          "name": "Ripstop",
+          "aliases": [
+            "ripstop"
+          ]
+        },
+        {
+          "code": "NOMAX",
+          "name": "Nomax",
+          "aliases": [
+            "nomax"
+          ]
+        },
+        {
+          "code": "TAIPAN_DRILL",
+          "name": "Taipan Drill",
+          "aliases": [
+            "taipan drill"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LANYARD",
+      "name": "Lanyard",
+      "aliases": [
+        "lanyard",
+        "tali id"
+      ],
+      "size_mode": "none",
+      "size_chart": null,
+      "allowed_sizes": [],
+      "sizes_confirmed": true,
+      "materials": []
+    },
+    {
+      "code": "ID_CARD",
+      "name": "ID Card",
+      "aliases": [
+        "id card",
+        "idcard",
+        "id-card",
+        "kartu id"
+      ],
+      "size_mode": "custom",
+      "size_chart": null,
+      "allowed_sizes": [],
+      "sizes_confirmed": true,
+      "materials": []
+    },
+    {
+      "code": "POLO",
+      "name": "Polo",
+      "aliases": [
+        "polo",
+        "polo shirt",
+        "kaos polo",
+        "kaus polo"
+      ],
+      "size_mode": "chart",
+      "size_chart": null,
+      "sizes_confirmed": false,
+      "materials": [
+        {
+          "code": "LACOSTE_CVC",
+          "name": "Lacoste CVC",
+          "aliases": [
+            "lacoste cvc",
+            "cvc"
+          ]
+        },
+        {
+          "code": "LACOSTE_PE",
+          "name": "Lacoste PE",
+          "aliases": [
+            "lacoste pe",
+            "pe"
+          ]
+        },
+        {
+          "code": "PIQUE",
+          "name": "Pique",
+          "aliases": [
+            "pique"
+          ]
+        }
+      ],
+      "allowed_sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL",
+        "XXXXL",
+        "5XL"
+      ]
+    }
+  ],
+  "size_charts": {
+    "KAOS": {
+      "kolom": [
+        "lebar",
+        "panjang"
+      ],
+      "satuan": "cm",
+      "baris": {
+        "S": [
+          48,
+          68
+        ],
+        "M": [
+          50,
+          70
+        ],
+        "L": [
+          52,
+          73
+        ],
+        "XL": [
+          54,
+          76
+        ],
+        "XXL": [
+          56,
+          78
+        ],
+        "XXXL": [
+          58,
+          80
+        ]
+      }
+    },
+    "KEMEJA_PDH": {
+      "kolom": [
+        "lebar",
+        "panjang"
+      ],
+      "satuan": "cm",
+      "baris": {
+        "S": [
+          50,
+          66
+        ],
+        "M": [
+          52,
+          68
+        ],
+        "L": [
+          54,
+          70
+        ],
+        "XL": [
+          56,
+          72
+        ],
+        "XXL": [
+          58,
+          74
+        ],
+        "XXXL": [
+          60,
+          76
+        ],
+        "XXXXL": [
+          62,
+          77
+        ]
+      }
+    },
+    "JERSEY": {
+      "kolom": [
+        "lebar",
+        "panjang"
+      ],
+      "satuan": "cm",
+      "baris": {
+        "XS": [
+          46,
+          65
+        ],
+        "S": [
+          48,
+          65
+        ],
+        "M": [
+          50,
+          69
+        ],
+        "L": [
+          52,
+          72
+        ],
+        "XL": [
+          55,
+          74
+        ],
+        "XXL": [
+          59,
+          78
+        ],
+        "XXXL": [
+          62,
+          78
+        ]
+      }
+    }
+  },
+  "size_aliases": {
+    "2XL": "XXL",
+    "3XL": "XXXL",
+    "4XL": "XXXXL",
+    "XXXXXL": "5XL"
+  },
+  "id_card_default": {
+    "width_cm": 8.6,
+    "height_cm": 5.4
+  }
+}

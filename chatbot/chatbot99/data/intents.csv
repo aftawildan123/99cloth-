@@ -1,0 +1,1401 @@
+text,intent
+mau pesan kaos 50 pcs,buat_pesanan
+bisa bikin seragam panitia ga,buat_pesanan
+saya mau order jaket buat angkatan,buat_pesanan
+pesan dong kak,buat_pesanan
+mau bikin pdh untuk acara kampus,buat_pesanan
+order lanyard 100 pcs,buat_pesanan
+mau buat id card panitia,buat_pesanan
+boleh pesan jersey tim futsal,buat_pesanan
+mau pesan baju,buat_pesanan
+bikin kaos komunitas bisa,buat_pesanan
+saya ingin memesan almamater,buat_pesanan
+mau order kemeja seragam kantor,buat_pesanan
+pesen kaos 100 pcs ya kak,buat_pesanan
+mau bikin hoodie,buat_pesanan
+mau mulai pesan,buat_pesanan
+aku mau order,buat_pesanan
+bisa dibuatkan jaket bomber,buat_pesanan
+pesan jersey 30 pcs,buat_pesanan
+mau pesan wearpack,buat_pesanan
+order kaos angkatan 2026,buat_pesanan
+mau bikin seragam,buat_pesanan
+tolong buatkan pesanan kaos,buat_pesanan
+mau buat pesanan baru,buat_pesanan
+pesan pdh 40 pcs,buat_pesanan
+bahan kaos apa saja,tanya_bahan
+ada bahan apa untuk jaket,tanya_bahan
+kaosnya pakai bahan apa kak,tanya_bahan
+pilihan bahan pdh apa saja,tanya_bahan
+bahan jersey apa aja,tanya_bahan
+cotton combed itu apa,tanya_bahan
+beda bahan combed sama bamboo apa,tanya_bahan
+bahan seragam yang tersedia apa,tanya_bahan
+kainnya apa aja kak,tanya_bahan
+ada bahan apa saja,tanya_bahan
+bahan almamater apa,tanya_bahan
+jenis bahan jaket apa saja,tanya_bahan
+apa itu dryfit,tanya_bahan
+bahan yang bagus buat kaos apa,tanya_bahan
+bahan cattlepack apa aja,tanya_bahan
+pakai kain apa untuk pdh,tanya_bahan
+bahan nya apa aja kak,tanya_bahan
+ada pilihan bahan apa,tanya_bahan
+bahan vest apa saja,tanya_bahan
+pilihan kain jersey,tanya_bahan
+ukuran kaos apa saja,tanya_ukuran
+size chart kaos,tanya_ukuran
+ada size xxl ga,tanya_ukuran
+ukuran pdh sampai berapa,tanya_ukuran
+tabel ukuran jersey,tanya_ukuran
+ukuran id card berapa,tanya_ukuran
+ukuran lanyard berapa,tanya_ukuran
+size nya sampai apa,tanya_ukuran
+ukuran kemeja apa saja,tanya_ukuran
+ada ukuran besar ga,tanya_ukuran
+ukuran s sampai xxxl ada,tanya_ukuran
+size chart jersey dong,tanya_ukuran
+ukuran jaket apa aja,tanya_ukuran
+bisa ukuran custom ga,tanya_ukuran
+panjang dan lebar kaos m berapa,tanya_ukuran
+ukuran xl kaos berapa cm,tanya_ukuran
+ada size anak ga,tanya_ukuran
+tolong kirim size chart,tanya_ukuran
+ukuran seragam,tanya_ukuran
+sizenya apa aja kak,tanya_ukuran
+cara pesan gimana,tanya_cara_order
+alur order gimana kak,tanya_cara_order
+gimana cara order,tanya_cara_order
+prosesnya seperti apa,tanya_cara_order
+langkah pemesanan,tanya_cara_order
+bagaimana cara memesan,tanya_cara_order
+order nya gimana,tanya_cara_order
+tahapan pemesanan apa saja,tanya_cara_order
+mau pesan caranya gimana,tanya_cara_order
+proses pesan dari awal sampai selesai,tanya_cara_order
+alur pemesanan,tanya_cara_order
+jelaskan cara ordernya,tanya_cara_order
+gimana prosesnya kak,tanya_cara_order
+bagaimana alur pesanan,tanya_cara_order
+cara order konveksi,tanya_cara_order
+step pesan apa aja,tanya_cara_order
+prosedur order,tanya_cara_order
+kalau mau pesan harus gimana,tanya_cara_order
+caranya pesan gimana ya,tanya_cara_order
+proses produksinya gimana,tanya_cara_order
+dp nya berapa,tanya_dp
+minimal dp berapa persen,tanya_dp
+bayar dp berapa,tanya_dp
+harus bayar di muka berapa,tanya_dp
+uang muka berapa,tanya_dp
+dp 60 persen ya,tanya_dp
+sistem pembayarannya gimana,tanya_dp
+kapan pelunasan,tanya_dp
+bisa dp lebih kecil ga,tanya_dp
+pembayaran bagaimana,tanya_dp
+berapa persen dp,tanya_dp
+bayarnya kapan,tanya_dp
+pelunasan setelah barang jadi ya,tanya_dp
+wajib dp ga,tanya_dp
+aturan dp nya apa,tanya_dp
+kalau dp berapa minimal,tanya_dp
+metode pembayaran,tanya_dp
+tanda jadi berapa,tanya_dp
+bayar di awal berapa,tanya_dp
+pelunasan kapan,tanya_dp
+harga kaos berapa,tanya_harga
+brp harga pdh,tanya_harga
+harga jaket 50 pcs berapa,tanya_harga
+estimasi harga,tanya_harga
+kisaran harga jersey,tanya_harga
+biaya bikin seragam berapa,tanya_harga
+harga satuan kaos,tanya_harga
+berapa harga lanyard,tanya_harga
+harga almamater berapa,tanya_harga
+kaos combed harganya berapa,tanya_harga
+minta daftar harga,tanya_harga
+pricelist dong,tanya_harga
+harga grosir kaos,tanya_harga
+harga id card per pcs,tanya_harga
+bisa nego harga ga,tanya_harga
+berapa biaya pesan 100 kaos,tanya_harga
+total harganya berapa,tanya_harga
+harga hoodie,tanya_harga
+harga cattlepack,tanya_harga
+harga murah ada ga,tanya_harga
+halo,lainnya
+hai kak,lainnya
+selamat pagi,lainnya
+terima kasih,lainnya
+oke kak,lainnya
+siap,lainnya
+makasih ya,lainnya
+assalamualaikum,lainnya
+p,lainnya
+test,lainnya
+kamu siapa,lainnya
+apa kabar,lainnya
+cuaca hari ini gimana,lainnya
+bisa bahasa inggris,lainnya
+hai,lainnya
+selamat siang,lainnya
+oke,lainnya
+iya,lainnya
+sip,lainnya
+mantap,lainnya
+bot ini apa,lainnya
+kamu bisa apa,lainnya
+ok makasih,lainnya
+waalaikumsalam,lainnya
+selamat malam,lainnya
+lagi apa,lainnya
+siapa presiden indonesia,lainnya
+rekomendasi film dong,lainnya
+good morning,lainnya
+tes,lainnya
+kaos paling laris apa ya kak,tanya_terlaris
+ada kaos apa aja yang paling direkomendasikan,tanya_rekomendasi
+bahan apa yang paling bagus,tanya_rekomendasi
+rekomendasi bahan kaos dong,tanya_rekomendasi
+mana yang paling bagus kak,tanya_rekomendasi
+produk terlaris apa,tanya_terlaris
+bahan yang adem apa,tanya_rekomendasi
+kaos untuk panitia bagusnya bahan apa,tanya_rekomendasi
+minta rekomendasi bahan,tanya_rekomendasi
+bagusnya pakai bahan apa kak,tanya_rekomendasi
+yang paling sering dipesan apa,tanya_terlaris
+saran bahan untuk seragam dong,tanya_rekomendasi
+jaket yang cocok buat hujan apa,tanya_rekomendasi
+bahan yang awet apa,tanya_rekomendasi
+bahan paling nyaman apa,tanya_rekomendasi
+enakan combed atau bamboo,tanya_rekomendasi
+mana lebih bagus combed atau modal,tanya_rekomendasi
+rekomendasi produk buat angkatan,tanya_rekomendasi
+kaos apa yang paling diminati,tanya_rekomendasi
+saranin dong bahan yang bagus,tanya_rekomendasi
+bahan mana yang paling direkomendasikan,tanya_rekomendasi
+pdh yang paling laris apa,tanya_terlaris
+selain kaos ada jual apa,tanya_produk
+produk apa saja yang ada,tanya_produk
+jual apa aja kak,tanya_produk
+bisa bikin apa saja,tanya_produk
+ada produk apa aja,tanya_produk
+katalog produknya apa saja,tanya_produk
+apa saja yang bisa dipesan,tanya_produk
+layanan apa saja,tanya_produk
+kalian jual apa,tanya_produk
+produk yang tersedia apa,tanya_produk
+apa aja yang bisa dibuat,tanya_produk
+jenis produknya apa aja,tanya_produk
+list produk dong,tanya_produk
+selain jersey ada apa,tanya_produk
+kamu jual apa,tanya_produk
+apa saja barang yang dibuat,tanya_produk
+konveksi ini bikin apa aja,tanya_produk
+ada produk selain kaos,tanya_produk
+apa saja yang diproduksi,tanya_produk
+produknya apa saja kak,tanya_produk
+kaos ada bahan apa,tanya_bahan
+pilihan bahan untuk jaket,tanya_bahan
+bahan yang tersedia apa aja,tanya_bahan
+macam macam bahan kaos,tanya_bahan
+jenis kain pdh,tanya_bahan
+bahan jersey ada apa,tanya_bahan
+apa saja pilihan bahannya,tanya_bahan
+bahan seragam ada apa,tanya_bahan
+list bahan kaos dong,tanya_bahan
+kain apa saja yang ada,tanya_bahan
+enaknya bahan apa,tanya_rekomendasi
+yang bagus bahan apa untuk kaos,tanya_rekomendasi
+yang terbaik bahan apa,tanya_rekomendasi
+bahan terbaik apa,tanya_rekomendasi
+mana yang lebih bagus,tanya_rekomendasi
+bahan yang direkomendasikan apa,tanya_rekomendasi
+paling direkomendasikan apa,tanya_rekomendasi
+kasih saran bahan dong,tanya_rekomendasi
+menurut kamu bahan apa yang bagus,tanya_rekomendasi
+pilih bahan apa ya kak enaknya,tanya_rekomendasi
+tolong bikinin saya jaket buat panitia,buat_pesanan
+aku order satu kaos ukuran S,buat_pesanan
+mau bikin lanyard buat acara kampus,buat_pesanan
+buatkan draf pesanan 20 lembar id card,buat_pesanan
+saya ingin buat jersey untuk tim basket,buat_pesanan
+pesenin kaos buat acara keluarga dong,buat_pesanan
+kak aku jadi order pdh nya,buat_pesanan
+jadi bikin 15 seragam ya,buat_pesanan
+bahannya apa aja,tanya_bahan
+jersey ada pilihan kain apa,tanya_bahan
+kalau jersey bahannya apa aja,tanya_bahan
+kain yang bisa dipakai buat wearpack apa saja,tanya_bahan
+jaket ada bahan taslan juga kah,tanya_bahan
+ada opsi kain lain selain fleece,tanya_bahan
+material almamater yang tersedia apa,tanya_bahan
+ukuran s lebarnya berapa,tanya_ukuran
+yang m panjangnya berapa cm,tanya_ukuran
+size chart jersey dong kak,tanya_ukuran
+berapa dimensi id card standar,tanya_ukuran
+ukuran lanyard panjangnya berapa,tanya_ukuran
+minta daftar ukuran yang bisa dipilih,tanya_ukuran
+fit size 3xl lebar dadanya brp,tanya_ukuran
+kalau ukuran XL ukurannya gimana,tanya_ukuran
+alur order dari konsultasi sampai jadi,tanya_cara_order
+langkah pemesanan kaos bagaimana ya,tanya_cara_order
+saya perlu kirim apa buat mulai pesan,tanya_cara_order
+prosedur bikin seragamnya gimana,tanya_cara_order
+cara bikin draf pesanan di sini,tanya_cara_order
+dp nya berapa kalau buat 20 pcs,tanya_dp
+kapan harus bayar sisanya,tanya_dp
+bayar di muka brp persen sih,tanya_dp
+pelunasan sebelum ambil barang ya,tanya_dp
+apakah bayar lunas setelah jadi,tanya_dp
+kalau 24 pcs harganya berapa,tanya_harga
+hrg kaos satuan mulai brp,tanya_harga
+misalnya order 5 hoodie totalnya mahal ga,tanya_harga
+boleh minta estimasi biaya untuk 12 pdh,tanya_harga
+kalau 40 helai pakai modal berapa biayanya,tanya_harga
+butuh penawaran untuk 50 jaket,tanya_harga
+kaos combed buat 2 lusin budget berapaan ya,tanya_harga
+tarif cetak id card satu buah,tanya_harga
+yang dijual cuma kaos atau ada yang lain,tanya_produk
+di sini bisa buat produk apa saja,tanya_produk
+produk selain jaket pilihannya apa,tanya_produk
+minta lihat katalog konveksi,tanya_produk
+katalog produk buat organisasi ada apa aja,tanya_produk
+kalau bukan baju ada produk apa,tanya_produk
+cotton bamboo cocok buat acara outdoor nggak,tanya_rekomendasi
+bedanya combed sama modal apa,tanya_rekomendasi
+rekomendasi bahan untuk olahraga sore,tanya_rekomendasi
+kalau buat dipakai panas panasan cocok yang mana,tanya_rekomendasi
+bagusan kain taslan atau baby canvas buat jaket harian,tanya_rekomendasi
+minta saran kain sesuai anggaran,tanya_rekomendasi
+bahan yang disarankan buat kaos panitia outdoor,tanya_rekomendasi
+cotton modal cocok untuk pemakaian harian,tanya_rekomendasi
+pilihan yang paling sering dibeli pelanggan,tanya_terlaris
+bestseller produk konveksi apa,tanya_terlaris
+apa best seller untuk kaos,tanya_terlaris
+kain terlaris di antara opsi jersey,tanya_terlaris
+kaos mana yang paling laku buat angkatan,tanya_terlaris
+produk paling banyak dipesan akhir akhir ini,tanya_terlaris
+apa yang umumnya paling laku di toko ini,tanya_terlaris
+item yang paling laris bulan ini,tanya_terlaris
+data bahan kaos yang paling banyak dipesan,tanya_terlaris
+yang sering habis karena laris yang mana,tanya_terlaris
+pesanan jersey terbanyak pakai bahan apa,tanya_terlaris
+mana produk yang paling sering diorder pelanggan,tanya_terlaris
+penjualan paling tinggi produk apa,tanya_terlaris
+ada daftar kaos terlaris nggak,tanya_terlaris
+top penjualan bahan jaket apa,tanya_terlaris
+produk mana yang paling diminati dari data penjualan,tanya_terlaris
+ada moq buat kaos nggak,tanya_minimum
+minimal order lanyard berapa pcs,tanya_minimum
+satu lembar bisa dipesan apa harus banyak,tanya_minimum
+boleh bikin satuan aja atau wajib lusinan,tanya_minimum
+berapa minimum pemesanan jersey,tanya_minimum
+order paling sedikit berapa potong,tanya_minimum
+bisa beli kaos satuan ga,tanya_minimum
+jumlah minimal buat seragam kantor berapa,tanya_minimum
+kalau pesan dua pcs masuk minimum order ga,tanya_minimum
+minimal bikin jaket berapa,tanya_minimum
+pemesanan wajib berapa biji,tanya_minimum
+wajib order dengan jumlah minimum berapa,tanya_minimum
+berapa pcs batas paling kecil,tanya_minimum
+beli eceran dilayani tidak,tanya_minimum
+biasanya berapa lama pengerjaan kaos,tanya_pengerjaan
+pengerjaannya berapa hari kak,tanya_pengerjaan
+lead time untuk seragam kantor,tanya_pengerjaan
+butuh berapa hari sampai siap diambil,tanya_pengerjaan
+kalau cetak 30 bisa jadi kapan,tanya_pengerjaan
+kapan produksi bisa selesai,tanya_pengerjaan
+durasi produksi dari desain disetujui,tanya_pengerjaan
+estimasi waktu pengerjaan jersey berapa hari,tanya_pengerjaan
+ada estimasi kapan barang ready,tanya_pengerjaan
+proses jahit jaket biasanya berapa minggu,tanya_pengerjaan
+lama produksinya berapa,tanya_pengerjaan
+butuh selesai sebelum acara bisa dikejar nggak,tanya_pengerjaan
+untuk 50 wearpack butuh waktu berapa,tanya_pengerjaan
+berapa lama sampai draf menjadi barang jadi,tanya_pengerjaan
+apa perlu desain sendiri,tanya_desain
+kalau saya punya logo bisa dipakai,tanya_desain
+format file logo yang diterima apa,tanya_desain
+bisa bantu buat mockup,tanya_desain
+kapan saya acc desain,tanya_desain
+saya perlu cek desain sebelum produksi tidak,tanya_desain
+mau kirim desain sendiri filenya format apa,tanya_desain
+admin bisa bantu siapkan desain kaos nggak,tanya_desain
+gambar untuk desain pakai file apa,tanya_desain
+bisa lihat contoh desain sebelum dibuat,tanya_desain
+apakah desainnya perlu disetujui dulu,tanya_desain
+pilihan revisi mockup bagaimana kak,tanya_desain
+cara menyerahkan file design saya,tanya_desain
+siapa yang membuat order report dan gambar,tanya_desain
+ongkir ke surabaya berapa,tanya_pengiriman
+kalau sudah jadi bisa dikirim ga,tanya_pengiriman
+pakai ekspedisi apa biasanya,tanya_pengiriman
+bisa ambil sendiri atau wajib dikirim,tanya_pengiriman
+setelah pelunasan barang diantar ya,tanya_pengiriman
+pengiriman keluar pulau tersedia,tanya_pengiriman
+apakah bisa dikirim ke alamat kampus,tanya_pengiriman
+metode kirim barang apa saja,tanya_pengiriman
+pesanan selesai ambilnya gimana,tanya_pengiriman
+berapa biaya pengiriman ke malang,tanya_pengiriman
+boleh diambil langsung di konveksi,tanya_pengiriman
+ada opsi kirim lewat kurir,tanya_pengiriman
+syarat pengambilan barang setelah selesai,tanya_pengiriman
+ongkir dibayar kapan kak,tanya_pengiriman
+belum jadi pesan ya,lainnya
+saya cuma lihat lihat dulu,lainnya
+mau diskusi dulu dengan tim,lainnya
+jangan catat apa apa sekarang,lainnya
+belum mau ganti produk,lainnya
+oke nanti balik lagi,lainnya
+makasih udah bantu jelasin,lainnya
+saya tanya ke panitia dulu ya,lainnya
+aku lupa nama acaranya,lainnya
+tolong catat 40 ID Card untuk acara sekolah,buat_pesanan
+fix ambil 75 kaos ya,buat_pesanan
+kak pesenin ID Card buat satu angkatan,buat_pesanan
+kami ingin memesan 75 buah jersey basket,buat_pesanan
+mau bikin jaket bomber warna navy sejumlah 40,buat_pesanan
+saya mau tambah pesanan seragam,buat_pesanan
+pesen PDL sama id card dong,buat_pesanan
+bikinin draf untuk 75 hoodie dulu,buat_pesanan
+min jadiin pesanan baju kerja yang kemarin,buat_pesanan
+order kaos komunitas atas nama panitia reuni,buat_pesanan
+saya pesan jaket dulu deh,buat_pesanan
+aku jadi ambil kaos panitia sebanyak 75 pcs,buat_pesanan
+tolong buatkan jersey buat anak komunitas,buat_pesanan
+boleh dibikinkan 40 lanyard,buat_pesanan
+ayo mulai pesanan kaos komunitas,buat_pesanan
+kami mau produksi jaket untuk 32 orang,buat_pesanan
+masukin 75 kaos komunitas ke daftar pesanan,buat_pesanan
+aku mau booking hoodie buat tim kantor,buat_pesanan
+pesen kaos kanggo kelas kita ya,buat_pesanan
+bikin jaket angkatan dong yang ukuran L,buat_pesanan
+tolong catat 100 jaket untuk acara sekolah,buat_pesanan
+fix ambil 32 PDH ya,buat_pesanan
+kak pesenin jersey basket buat satu angkatan,buat_pesanan
+kami ingin memesan 24 buah ID Card,buat_pesanan
+mau bikin tali ID warna navy sejumlah 18,buat_pesanan
+saya mau tambah pesanan ID Card,buat_pesanan
+pesen kaos sama id card dong,buat_pesanan
+bikinin draf untuk 18 jaket bomber dulu,buat_pesanan
+min jadiin pesanan PDL yang kemarin,buat_pesanan
+order seragam atas nama panitia reuni,buat_pesanan
+saya pesan hoodie dulu deh,buat_pesanan
+aku jadi ambil kartu panitia sebanyak 32 pcs,buat_pesanan
+tolong buatkan kartu panitia buat anak komunitas,buat_pesanan
+boleh dibikinkan 12 jaket bomber,buat_pesanan
+ayo mulai pesanan almamater,buat_pesanan
+kami mau produksi kaos komunitas untuk 32 orang,buat_pesanan
+masukin 100 kaos ke daftar pesanan,buat_pesanan
+aku mau booking PDH buat tim kantor,buat_pesanan
+pesen lanyard kanggo kelas kita ya,buat_pesanan
+bikin kaus kelas dong yang ukuran L,buat_pesanan
+tolong catat 32 kaos untuk acara sekolah,buat_pesanan
+fix ambil 75 jersey futsal ya,buat_pesanan
+kak pesenin jaket angkatan buat satu angkatan,buat_pesanan
+kami ingin memesan 75 buah PDH,buat_pesanan
+mau bikin kaus kelas warna navy sejumlah 32,buat_pesanan
+saya mau tambah pesanan PDH,buat_pesanan
+pesen wearpack sama id card dong,buat_pesanan
+bikinin draf untuk 18 rompi dulu,buat_pesanan
+min jadiin pesanan jaket yang kemarin,buat_pesanan
+order jaket bomber atas nama panitia reuni,buat_pesanan
+saya pesan almamater dulu deh,buat_pesanan
+aku jadi ambil almamater sebanyak 100 pcs,buat_pesanan
+tolong buatkan jaket bomber buat anak komunitas,buat_pesanan
+boleh dibikinkan 32 tali ID,buat_pesanan
+ayo mulai pesanan baju kerja,buat_pesanan
+kami mau produksi seragam untuk 100 orang,buat_pesanan
+masukin 24 jaket ke daftar pesanan,buat_pesanan
+aku mau booking tali ID buat tim kantor,buat_pesanan
+pesen almamater kanggo kelas kita ya,buat_pesanan
+bikin jersey futsal dong yang ukuran L,buat_pesanan
+tolong catat 75 wearpack untuk acara sekolah,buat_pesanan
+fix ambil 100 kaus kelas ya,buat_pesanan
+kak pesenin jaket bomber buat satu angkatan,buat_pesanan
+kami ingin memesan 100 buah kaos komunitas,buat_pesanan
+mau bikin almamater warna navy sejumlah 100,buat_pesanan
+saya mau tambah pesanan jersey futsal,buat_pesanan
+pesen baju kerja sama id card dong,buat_pesanan
+bikinin draf untuk 40 lanyard dulu,buat_pesanan
+baju kerja tersedia dalam kain apa saja,tanya_bahan
+boleh lihat sampel bahan rompi,tanya_bahan
+apa nama bahan dasar kaos panitia ini,tanya_bahan
+kain jersey futsal tuh ada jenis apa aja,tanya_bahan
+daftar pilihan material untuk jaket angkatan dong,tanya_bahan
+stok bahan buat PDH apa aja min,tanya_bahan
+ada contoh tekstur kain jaket bomber gak,tanya_bahan
+jelaskan karakteristik bahan jersey basket,tanya_bahan
+minta katalog kain untuk kaus kelas,tanya_bahan
+bahan kaos komunitas tebal atau tipis,tanya_bahan
+ada berapa opsi bahan kaos komunitas di sini,tanya_bahan
+almamater itu terbuat dari apa,tanya_bahan
+kalau bikin kaos panitia pakainya kain jenis apa,tanya_bahan
+aku mau cek varian kain hoodie,tanya_bahan
+kain rompi iki opo jenise,tanya_bahan
+ada alternatif bahan jaket bomber lainnya,tanya_bahan
+bhn kemeja yg ready apa,tanya_bahan
+komposisi kain PDH apa ya,tanya_bahan
+jelasin perbedaan bahan kaos panitia yang ada,tanya_bahan
+kaos panitia tersedia dalam kain apa saja,tanya_bahan
+boleh lihat sampel bahan jersey futsal,tanya_bahan
+apa nama bahan dasar hoodie ini,tanya_bahan
+kain seragam tuh ada jenis apa aja,tanya_bahan
+daftar pilihan material untuk hoodie dong,tanya_bahan
+stok bahan buat jaket apa aja min,tanya_bahan
+ada contoh tekstur kain jersey gak,tanya_bahan
+jelaskan karakteristik bahan kaos komunitas,tanya_bahan
+minta katalog kain untuk PDH,tanya_bahan
+bahan hoodie tebal atau tipis,tanya_bahan
+ada berapa opsi bahan kaus kelas di sini,tanya_bahan
+kemeja itu terbuat dari apa,tanya_bahan
+kalau bikin jersey basket pakainya kain jenis apa,tanya_bahan
+aku mau cek varian kain jaket,tanya_bahan
+kain PDH iki opo jenise,tanya_bahan
+ada alternatif bahan almamater lainnya,tanya_bahan
+bhn seragam kantor yg ready apa,tanya_bahan
+komposisi kain kaos panitia apa ya,tanya_bahan
+jelasin perbedaan bahan kemeja yang ada,tanya_bahan
+hoodie tersedia dalam kain apa saja,tanya_bahan
+boleh lihat sampel bahan jaket bomber,tanya_bahan
+apa nama bahan dasar wearpack ini,tanya_bahan
+kain PDL tuh ada jenis apa aja,tanya_bahan
+daftar pilihan material untuk rompi dong,tanya_bahan
+stok bahan buat jersey basket apa aja min,tanya_bahan
+ada contoh tekstur kain jaket angkatan gak,tanya_bahan
+jelaskan karakteristik bahan kaos panitia,tanya_bahan
+minta katalog kain untuk kaos panitia,tanya_bahan
+bahan kaos panitia tebal atau tipis,tanya_bahan
+ada berapa opsi bahan jaket angkatan di sini,tanya_bahan
+hoodie itu terbuat dari apa,tanya_bahan
+kalau bikin PDL pakainya kain jenis apa,tanya_bahan
+aku mau cek varian kain kaos komunitas,tanya_bahan
+kain hoodie iki opo jenise,tanya_bahan
+ada alternatif bahan jersey futsal lainnya,tanya_bahan
+bhn wearpack yg ready apa,tanya_bahan
+komposisi kain baju kerja apa ya,tanya_bahan
+jelasin perbedaan bahan seragam kantor yang ada,tanya_bahan
+wearpack tersedia dalam kain apa saja,tanya_bahan
+boleh lihat sampel bahan kaus kelas,tanya_bahan
+apa nama bahan dasar jersey futsal ini,tanya_bahan
+kain PDH tuh ada jenis apa aja,tanya_bahan
+daftar pilihan material untuk jersey dong,tanya_bahan
+stok bahan buat kemeja apa aja min,tanya_bahan
+boleh lihat size guide jersey,tanya_ukuran
+tersedia jersey basket untuk anak kecil gak,tanya_ukuran
+jaket XL panjang badannya berapa,tanya_ukuran
+panduan ukur lingkar dada PDH,tanya_ukuran
+size paling kecil untuk PDL apa,tanya_ukuran
+bisa ubah ukuran seragam kantor sesuai badan,tanya_ukuran
+lebar PDL XXL berapa sentimeter,tanya_ukuran
+yang kemeja ada sampai 4xl,tanya_ukuran
+jaket angkatan punya ukuran jumbo tidak,tanya_ukuran
+tabel panjang dan lebar seragam dong,tanya_ukuran
+ukuran jaket wanita sama dengan pria ga,tanya_ukuran
+minta detail ukuran almamater yang medium,tanya_ukuran
+kalau tinggi 170 cocok size hoodie apa,tanya_ukuran
+PDH ukuran paling besar berapa,tanya_ukuran
+ukrn kaos lengkapnya mana ya,tanya_ukuran
+apa ukuran jersey basket bisa beda tiap orang,tanya_ukuran
+jaket sing gedhe ukuran piro,tanya_ukuran
+standar ukuran jaket di sini bagaimana,tanya_ukuran
+gimana mengukur jaket biar pas,tanya_ukuran
+ada size xs untuk seragam gak,tanya_ukuran
+boleh lihat size guide seragam,tanya_ukuran
+tersedia seragam kantor untuk anak kecil gak,tanya_ukuran
+jersey basket XL panjang badannya berapa,tanya_ukuran
+panduan ukur lingkar dada rompi,tanya_ukuran
+size paling kecil untuk jaket angkatan apa,tanya_ukuran
+bisa ubah ukuran wearpack sesuai badan,tanya_ukuran
+lebar jersey XXL berapa sentimeter,tanya_ukuran
+yang kaus kelas ada sampai 4xl,tanya_ukuran
+wearpack punya ukuran jumbo tidak,tanya_ukuran
+tabel panjang dan lebar jersey dong,tanya_ukuran
+ukuran kaos panitia wanita sama dengan pria ga,tanya_ukuran
+minta detail ukuran jaket yang medium,tanya_ukuran
+kalau tinggi 170 cocok size kaus kelas apa,tanya_ukuran
+wearpack ukuran paling besar berapa,tanya_ukuran
+ukrn jersey lengkapnya mana ya,tanya_ukuran
+apa ukuran baju kerja bisa beda tiap orang,tanya_ukuran
+kaus kelas sing gedhe ukuran piro,tanya_ukuran
+standar ukuran jersey futsal di sini bagaimana,tanya_ukuran
+gimana mengukur wearpack biar pas,tanya_ukuran
+ada size xs untuk kaos gak,tanya_ukuran
+boleh lihat size guide baju kerja,tanya_ukuran
+tersedia rompi untuk anak kecil gak,tanya_ukuran
+PDL XL panjang badannya berapa,tanya_ukuran
+panduan ukur lingkar dada seragam kantor,tanya_ukuran
+size paling kecil untuk kemeja apa,tanya_ukuran
+bisa ubah ukuran kaos sesuai badan,tanya_ukuran
+lebar jaket angkatan XXL berapa sentimeter,tanya_ukuran
+yang jaket ada sampai 4xl,tanya_ukuran
+seragam kantor punya ukuran jumbo tidak,tanya_ukuran
+tabel panjang dan lebar jaket bomber dong,tanya_ukuran
+ukuran jersey futsal wanita sama dengan pria ga,tanya_ukuran
+minta detail ukuran PDL yang medium,tanya_ukuran
+kalau tinggi 170 cocok size seragam apa,tanya_ukuran
+jersey ukuran paling besar berapa,tanya_ukuran
+ukrn kaos panitia lengkapnya mana ya,tanya_ukuran
+apa ukuran kemeja bisa beda tiap orang,tanya_ukuran
+jersey futsal sing gedhe ukuran piro,tanya_ukuran
+standar ukuran jaket angkatan di sini bagaimana,tanya_ukuran
+gimana mengukur hoodie biar pas,tanya_ukuran
+ada size xs untuk rompi gak,tanya_ukuran
+boleh lihat size guide kaus kelas,tanya_ukuran
+tersedia kaus kelas untuk anak kecil gak,tanya_ukuran
+PDH XL panjang badannya berapa,tanya_ukuran
+panduan ukur lingkar dada hoodie,tanya_ukuran
+size paling kecil untuk jersey futsal apa,tanya_ukuran
+bisa ubah ukuran jersey sesuai badan,tanya_ukuran
+lebar seragam XXL berapa sentimeter,tanya_ukuran
+yang PDL ada sampai 4xl,tanya_ukuran
+jersey basket punya ukuran jumbo tidak,tanya_ukuran
+tabel panjang dan lebar kemeja dong,tanya_ukuran
+ukuran wearpack wanita sama dengan pria ga,tanya_ukuran
+minta detail ukuran rompi yang medium,tanya_ukuran
+mohon panduan pemesanan baju kerja,tanya_cara_order
+kalau saya ingin bikin seragam mulai darimana,tanya_cara_order
+untuk order jaket bomber harus isi apa dulu,tanya_cara_order
+cara masukin pesanan jaket angkatan lewat web gimana,tanya_cara_order
+habis pilih jersey basket ngapain lagi,tanya_cara_order
+syarat pemesanan seragam apa aja,tanya_cara_order
+tutorial order jersey futsal ada gak,tanya_cara_order
+tolong urutkan proses bikin wearpack,tanya_cara_order
+sistem order jersey futsal di sini seperti apa,tanya_cara_order
+pertama kali pesan jersey basket minta petunjuk dong,tanya_cara_order
+bikin jersey basket lewat chat bisa atau harus datang,tanya_cara_order
+prosedur pembelian kaos panitia secara online,tanya_cara_order
+gimana cara daftarin pesanan tali ID,tanya_cara_order
+kalau pesan jaket angkatan data apa yang dibutuhkan,tanya_cara_order
+minta alur lengkap order jersey futsal dari awal,tanya_cara_order
+apa langkah pertama kalau mau bikin ID Card,tanya_cara_order
+jelaskan tahapan pemesanan lanyard untuk instansi,tanya_cara_order
+kalo pesen almamater carane piye,tanya_cara_order
+bisa jelasin proses order baju kerja sampai dikonfirmasi,tanya_cara_order
+aku harus mulai dari mana untuk pesan kaus kelas,tanya_cara_order
+mohon panduan pemesanan kartu panitia,tanya_cara_order
+kalau saya ingin bikin PDL mulai darimana,tanya_cara_order
+untuk order kaos komunitas harus isi apa dulu,tanya_cara_order
+cara masukin pesanan kemeja lewat web gimana,tanya_cara_order
+habis pilih tali ID ngapain lagi,tanya_cara_order
+syarat pemesanan rompi apa aja,tanya_cara_order
+tutorial order jaket angkatan ada gak,tanya_cara_order
+tolong urutkan proses bikin jersey,tanya_cara_order
+sistem order jersey di sini seperti apa,tanya_cara_order
+pertama kali pesan kaos minta petunjuk dong,tanya_cara_order
+bikin kaos komunitas lewat chat bisa atau harus datang,tanya_cara_order
+prosedur pembelian jersey secara online,tanya_cara_order
+gimana cara daftarin pesanan kaos panitia,tanya_cara_order
+kalau pesan jersey data apa yang dibutuhkan,tanya_cara_order
+minta alur lengkap order jersey basket dari awal,tanya_cara_order
+apa langkah pertama kalau mau bikin jersey,tanya_cara_order
+jelaskan tahapan pemesanan PDL untuk instansi,tanya_cara_order
+kalo pesen jersey basket carane piye,tanya_cara_order
+bisa jelasin proses order hoodie sampai dikonfirmasi,tanya_cara_order
+aku harus mulai dari mana untuk pesan ID Card,tanya_cara_order
+mohon panduan pemesanan almamater,tanya_cara_order
+kalau saya ingin bikin rompi mulai darimana,tanya_cara_order
+untuk order jersey harus isi apa dulu,tanya_cara_order
+cara masukin pesanan seragam kantor lewat web gimana,tanya_cara_order
+habis pilih rompi ngapain lagi,tanya_cara_order
+syarat pemesanan kemeja apa aja,tanya_cara_order
+tutorial order lanyard ada gak,tanya_cara_order
+tolong urutkan proses bikin ID Card,tanya_cara_order
+sistem order seragam kantor di sini seperti apa,tanya_cara_order
+pertama kali pesan rompi minta petunjuk dong,tanya_cara_order
+bikin kaos lewat chat bisa atau harus datang,tanya_cara_order
+prosedur pembelian ID Card secara online,tanya_cara_order
+gimana cara daftarin pesanan ID Card,tanya_cara_order
+kalau pesan ID Card data apa yang dibutuhkan,tanya_cara_order
+minta alur lengkap order PDH dari awal,tanya_cara_order
+apa langkah pertama kalau mau bikin rompi,tanya_cara_order
+jelaskan tahapan pemesanan jaket angkatan untuk instansi,tanya_cara_order
+kalo pesen kemeja carane piye,tanya_cara_order
+bisa jelasin proses order jaket sampai dikonfirmasi,tanya_cara_order
+aku harus mulai dari mana untuk pesan rompi,tanya_cara_order
+mohon panduan pemesanan jaket angkatan,tanya_cara_order
+kalau saya ingin bikin kaos panitia mulai darimana,tanya_cara_order
+untuk order PDL harus isi apa dulu,tanya_cara_order
+cara masukin pesanan jersey futsal lewat web gimana,tanya_cara_order
+habis pilih kemeja ngapain lagi,tanya_cara_order
+syarat pemesanan jaket apa aja,tanya_cara_order
+tutorial order hoodie ada gak,tanya_cara_order
+tolong urutkan proses bikin kaos panitia,tanya_cara_order
+sistem order baju kerja di sini seperti apa,tanya_cara_order
+pertama kali pesan tali ID minta petunjuk dong,tanya_cara_order
+bikin ID Card lewat chat bisa atau harus datang,tanya_cara_order
+prosedur pembelian seragam kantor secara online,tanya_cara_order
+gimana cara daftarin pesanan PDH,tanya_cara_order
+kalau pesan kaus kelas data apa yang dibutuhkan,tanya_cara_order
+minta alur lengkap order kaos komunitas dari awal,tanya_cara_order
+bayar jaket bomber bisa dicicil ga,tanya_dp
+seragam kantor boleh lunas sekalian,tanya_dp
+berapa persentase panjar buat baju kerja,tanya_dp
+kalau lanyard bayar setengah dulu boleh,tanya_dp
+transfer uang muka kaos ke mana,tanya_dp
+sisanya untuk kaos komunitas dibayar waktu apa,tanya_dp
+syarat pembayaran awal untuk seragam kantor gimana,tanya_dp
+jersey harus kasih tanda jadi dulu ya,tanya_dp
+dp kaus kelas bisa pakai qris,tanya_dp
+bayar ID Card belakangan bisa gak,tanya_dp
+apakah baju kerja harus lunas sebelum diambil,tanya_dp
+boleh transfer dp jersey besok,tanya_dp
+berapa bagian yang wajib dibayar di awal buat tali ID,tanya_dp
+lanyard sistem bayarnya cash atau transfer,tanya_dp
+metode pelunasan jaket bomber apa aja,tanya_dp
+uang mukanya ID Card paling sedikit berapa persen,tanya_dp
+wearpack iso bayar bertahap ta,tanya_dp
+kapan batas pembayaran hoodie,tanya_dp
+apa bisa dp 30 persen untuk baju kerja,tanya_dp
+boleh bayar almamater saat barang jadi,tanya_dp
+bayar jaket angkatan bisa dicicil ga,tanya_dp
+baju kerja boleh lunas sekalian,tanya_dp
+berapa persentase panjar buat PDL,tanya_dp
+kalau jaket bayar setengah dulu boleh,tanya_dp
+transfer uang muka PDL ke mana,tanya_dp
+sisanya untuk kaus kelas dibayar waktu apa,tanya_dp
+syarat pembayaran awal untuk jaket angkatan gimana,tanya_dp
+lanyard harus kasih tanda jadi dulu ya,tanya_dp
+dp kemeja bisa pakai qris,tanya_dp
+bayar kaos komunitas belakangan bisa gak,tanya_dp
+apakah kaus kelas harus lunas sebelum diambil,tanya_dp
+boleh transfer dp lanyard besok,tanya_dp
+berapa bagian yang wajib dibayar di awal buat kaos komunitas,tanya_dp
+almamater sistem bayarnya cash atau transfer,tanya_dp
+metode pelunasan rompi apa aja,tanya_dp
+uang mukanya jaket angkatan paling sedikit berapa persen,tanya_dp
+almamater iso bayar bertahap ta,tanya_dp
+kapan batas pembayaran jaket bomber,tanya_dp
+apa bisa dp 30 persen untuk kaus kelas,tanya_dp
+boleh bayar kaus kelas saat barang jadi,tanya_dp
+bayar jersey bisa dicicil ga,tanya_dp
+PDL boleh lunas sekalian,tanya_dp
+berapa persentase panjar buat seragam,tanya_dp
+kalau jersey futsal bayar setengah dulu boleh,tanya_dp
+transfer uang muka kaus kelas ke mana,tanya_dp
+sisanya untuk kartu panitia dibayar waktu apa,tanya_dp
+syarat pembayaran awal untuk seragam gimana,tanya_dp
+baju kerja harus kasih tanda jadi dulu ya,tanya_dp
+dp ID Card bisa pakai qris,tanya_dp
+bayar baju kerja belakangan bisa gak,tanya_dp
+apakah rompi harus lunas sebelum diambil,tanya_dp
+boleh transfer dp jaket besok,tanya_dp
+berapa bagian yang wajib dibayar di awal buat kaos panitia,tanya_dp
+jaket bomber sistem bayarnya cash atau transfer,tanya_dp
+metode pelunasan jersey apa aja,tanya_dp
+uang mukanya jaket paling sedikit berapa persen,tanya_dp
+jaket iso bayar bertahap ta,tanya_dp
+kapan batas pembayaran kaus kelas,tanya_dp
+apa bisa dp 30 persen untuk jersey futsal,tanya_dp
+boleh bayar ID Card saat barang jadi,tanya_dp
+bayar lanyard bisa dicicil ga,tanya_dp
+kaos komunitas boleh lunas sekalian,tanya_dp
+berapa persentase panjar buat jersey basket,tanya_dp
+kalau jaket bomber bayar setengah dulu boleh,tanya_dp
+transfer uang muka jersey futsal ke mana,tanya_dp
+sisanya untuk jaket angkatan dibayar waktu apa,tanya_dp
+syarat pembayaran awal untuk kemeja gimana,tanya_dp
+hoodie harus kasih tanda jadi dulu ya,tanya_dp
+dp jersey bisa pakai qris,tanya_dp
+bayar kaos panitia belakangan bisa gak,tanya_dp
+apakah seragam kantor harus lunas sebelum diambil,tanya_dp
+boleh transfer dp PDL besok,tanya_dp
+berapa bagian yang wajib dibayar di awal buat kartu panitia,tanya_dp
+kaos panitia sistem bayarnya cash atau transfer,tanya_dp
+metode pelunasan jersey futsal apa aja,tanya_dp
+budget bikin 100 kaos komunitas kira kira habis berapa,tanya_harga
+kemeja per potong kena berapa,tanya_harga
+minta harga satu lusin almamater,tanya_harga
+ada potongan harga untuk 75 seragam kantor,tanya_harga
+buat kaos komunitas jatuhnya berapaan per orang,tanya_harga
+jaket angkatan regane piro mas,tanya_harga
+butuh quotation buat 100 lanyard,tanya_harga
+berapa tarif produksi jaket plus bordir,tanya_harga
+bisa minta rincian biaya jaket bomber,tanya_harga
+pesan ID Card tambah logo kena biaya lagi,tanya_harga
+PDH yang termurah berapa,tanya_harga
+berapa rupiah buat bikin 100 kaos,tanya_harga
+price list tali ID ada min,tanya_harga
+mau tahu total biaya 18 buah PDL,tanya_harga
+hrg jersey basket utk 75 org brp,tanya_harga
+harga jersey futsal bisa ditawar gak,tanya_harga
+ada diskon kalau beli seragam kantor jumlah besar,tanya_harga
+berapaan sih satu kaos komunitas di sini,tanya_harga
+mohon info kisaran harga jaket,tanya_harga
+ongkos bikin jaket bomber per biji,tanya_harga
+budget bikin 50 kemeja kira kira habis berapa,tanya_harga
+lanyard per potong kena berapa,tanya_harga
+minta harga satu lusin tali ID,tanya_harga
+ada potongan harga untuk 24 seragam,tanya_harga
+buat seragam kantor jatuhnya berapaan per orang,tanya_harga
+wearpack regane piro mas,tanya_harga
+butuh quotation buat 12 seragam kantor,tanya_harga
+berapa tarif produksi seragam plus bordir,tanya_harga
+bisa minta rincian biaya hoodie,tanya_harga
+pesan kemeja tambah logo kena biaya lagi,tanya_harga
+ID Card yang termurah berapa,tanya_harga
+berapa rupiah buat bikin 18 kaos panitia,tanya_harga
+price list jaket ada min,tanya_harga
+mau tahu total biaya 100 buah jaket bomber,tanya_harga
+hrg seragam kantor utk 100 org brp,tanya_harga
+harga jersey basket bisa ditawar gak,tanya_harga
+ada diskon kalau beli kaos komunitas jumlah besar,tanya_harga
+berapaan sih satu baju kerja di sini,tanya_harga
+mohon info kisaran harga hoodie,tanya_harga
+ongkos bikin wearpack per biji,tanya_harga
+budget bikin 24 kaos kira kira habis berapa,tanya_harga
+rompi per potong kena berapa,tanya_harga
+minta harga satu lusin jaket bomber,tanya_harga
+ada potongan harga untuk 50 rompi,tanya_harga
+buat jersey futsal jatuhnya berapaan per orang,tanya_harga
+jaket regane piro mas,tanya_harga
+butuh quotation buat 50 PDH,tanya_harga
+berapa tarif produksi kemeja plus bordir,tanya_harga
+bisa minta rincian biaya kaus kelas,tanya_harga
+pesan hoodie tambah logo kena biaya lagi,tanya_harga
+jersey basket yang termurah berapa,tanya_harga
+berapa rupiah buat bikin 32 jaket,tanya_harga
+price list kaos ada min,tanya_harga
+mau tahu total biaya 18 buah jersey futsal,tanya_harga
+hrg jaket bomber utk 18 org brp,tanya_harga
+harga seragam bisa ditawar gak,tanya_harga
+ada diskon kalau beli baju kerja jumlah besar,tanya_harga
+berapaan sih satu jaket di sini,tanya_harga
+mohon info kisaran harga almamater,tanya_harga
+ongkos bikin baju kerja per biji,tanya_harga
+budget bikin 32 baju kerja kira kira habis berapa,tanya_harga
+ID Card per lembar kena berapa,tanya_harga
+minta harga satu lusin kaos panitia,tanya_harga
+ada potongan harga untuk 12 baju kerja,tanya_harga
+buat PDH jatuhnya berapaan per orang,tanya_harga
+seragam regane piro mas,tanya_harga
+butuh quotation buat 75 seragam,tanya_harga
+berapa tarif produksi kaos plus bordir,tanya_harga
+bisa minta rincian biaya seragam kantor,tanya_harga
+pesan wearpack tambah logo kena biaya lagi,tanya_harga
+jersey yang termurah berapa,tanya_harga
+berapa rupiah buat bikin 75 kemeja,tanya_harga
+halo min,lainnya
+pagi admin,lainnya
+permisi kak,lainnya
+tes koneksi,lainnya
+matur suwun,lainnya
+terima kasih banyak,lainnya
+sudah jelas kok,lainnya
+aku tanya teman dulu,lainnya
+saya pikir dulu,lainnya
+sebentar ya,lainnya
+saya belum jadi ambil,lainnya
+aku masih lihat lihat,lainnya
+aku balik lagi nanti,lainnya
+bisa ngobrol sebentar,lainnya
+selamat sore,lainnya
+hai admin,lainnya
+salam kenal,lainnya
+maaf ganggu,lainnya
+aku tunggu dulu,lainnya
+makasih infonya,lainnya
+oke paham,lainnya
+selamat datang,lainnya
+botnya aktif,lainnya
+ada orang di sini,lainnya
+belum butuh apa apa,lainnya
+cuma cek chat,lainnya
+assalamualaikum admin,lainnya
+nanti saya kabari,lainnya
+saya mau diskusi dulu,lainnya
+baik saya mengerti,lainnya
+oke sampai ketemu,lainnya
+maaf chatnya kepencet,lainnya
+aku cuma iseng,lainnya
+tolong hitung dua kali tiga,lainnya
+lagi hujan di sini,lainnya
+jam berapa sekarang,lainnya
+apa arti namamu,lainnya
+boleh kenalan,lainnya
+hari ini hari apa,lainnya
+carikan resep nasi goreng,lainnya
+bisa nyanyi gak,lainnya
+siapa yang bikin kamu,lainnya
+besok libur ya,lainnya
+aku belum siap,lainnya
+oke terima kasih atas bantuannya,lainnya
+nanti aku kembali lagi,lainnya
+sudah ga perlu kak,lainnya
+halo selamat malam admin,lainnya
+bentar masih nunggu kabar,lainnya
+wah mantul,lainnya
+aku pikir pikir lagi,lainnya
+sugeng enjing,lainnya
+masih buka chatnya,lainnya
+tunggu konfirmasi tim saya dulu,lainnya
+baik kalau begitu,lainnya
+iya sudah saya baca,lainnya
+sama sama kak,lainnya
+tanya dong,lainnya
+tolong tunggu,lainnya
+cukup dulu ya,lainnya
+aku mau nanya sesuatu,lainnya
+saran bahan kaos komunitas untuk cuaca panas,tanya_rekomendasi
+enaknya almamater pakai apa kalau sering kehujanan,tanya_rekomendasi
+PDH yang nyaman buat aktivitas luar ruangan apa,tanya_rekomendasi
+kak tolong pilihkan kain rompi yang ringan,tanya_rekomendasi
+mana yang paling cocok buat seragam kantor anak sekolah,tanya_rekomendasi
+rekomendasi almamater yang harganya terjangkau,tanya_rekomendasi
+menurut admin rompi mana yang lebih awet,tanya_rekomendasi
+buat kerja lapangan cocoknya jersey basket bahan apa,tanya_rekomendasi
+aku bingung milih kain jaket angkatan ada saran,tanya_rekomendasi
+jaket bomber yang gak bikin gerah pilih yang mana,tanya_rekomendasi
+mending pilih apa untuk hoodie komunitas,tanya_rekomendasi
+ada rekomendasi hoodie yang gampang dicuci,tanya_rekomendasi
+jaket bomber bagusnya pakai kain apa biar adem,tanya_rekomendasi
+tolong saranin rompi buat kegiatan malam,tanya_rekomendasi
+pilihan terbaik untuk jersey futsal kantor apa,tanya_rekomendasi
+kemeja sing apik kanggo acara kampus apa,tanya_rekomendasi
+bahan jersey basket yang cepat kering sebaiknya apa,tanya_rekomendasi
+kasih ide kaos komunitas untuk hadiah dong,tanya_rekomendasi
+cocok gak jaket angkatan untuk acara outdoor,tanya_rekomendasi
+seragam kantor mana yang kamu rekomendasikan untuk harian,tanya_rekomendasi
+saran bahan kemeja untuk cuaca panas,tanya_rekomendasi
+enaknya jersey basket pakai apa kalau sering kehujanan,tanya_rekomendasi
+wearpack yang nyaman buat aktivitas luar ruangan apa,tanya_rekomendasi
+kak tolong pilihkan kain jaket angkatan yang ringan,tanya_rekomendasi
+mana yang paling cocok buat kaos komunitas anak sekolah,tanya_rekomendasi
+rekomendasi jaket angkatan yang harganya terjangkau,tanya_rekomendasi
+menurut admin wearpack mana yang lebih awet,tanya_rekomendasi
+buat kerja lapangan cocoknya kemeja bahan apa,tanya_rekomendasi
+aku bingung milih kain kemeja ada saran,tanya_rekomendasi
+almamater yang gak bikin gerah pilih yang mana,tanya_rekomendasi
+mending pilih apa untuk PDH komunitas,tanya_rekomendasi
+ada rekomendasi jersey yang gampang dicuci,tanya_rekomendasi
+rompi bagusnya pakai kain apa biar adem,tanya_rekomendasi
+tolong saranin baju kerja buat kegiatan malam,tanya_rekomendasi
+pilihan terbaik untuk kaos kantor apa,tanya_rekomendasi
+rompi sing apik kanggo acara kampus apa,tanya_rekomendasi
+bahan jaket bomber yang cepat kering sebaiknya apa,tanya_rekomendasi
+kasih ide baju kerja untuk hadiah dong,tanya_rekomendasi
+cocok gak jaket bomber untuk acara outdoor,tanya_rekomendasi
+almamater mana yang kamu rekomendasikan untuk harian,tanya_rekomendasi
+saran bahan kaos untuk cuaca panas,tanya_rekomendasi
+enaknya jersey futsal pakai apa kalau sering kehujanan,tanya_rekomendasi
+kaos komunitas yang nyaman buat aktivitas luar ruangan apa,tanya_rekomendasi
+kak tolong pilihkan kain baju kerja yang ringan,tanya_rekomendasi
+mana yang paling cocok buat kemeja anak sekolah,tanya_rekomendasi
+rekomendasi jersey basket yang harganya terjangkau,tanya_rekomendasi
+menurut admin jaket mana yang lebih awet,tanya_rekomendasi
+buat kerja lapangan cocoknya seragam bahan apa,tanya_rekomendasi
+aku bingung milih kain kaos panitia ada saran,tanya_rekomendasi
+jersey yang gak bikin gerah pilih yang mana,tanya_rekomendasi
+mending pilih apa untuk baju kerja komunitas,tanya_rekomendasi
+ada rekomendasi almamater yang gampang dicuci,tanya_rekomendasi
+baju kerja bagusnya pakai kain apa biar adem,tanya_rekomendasi
+tolong saranin wearpack buat kegiatan malam,tanya_rekomendasi
+pilihan terbaik untuk hoodie kantor apa,tanya_rekomendasi
+almamater sing apik kanggo acara kampus apa,tanya_rekomendasi
+bahan rompi yang cepat kering sebaiknya apa,tanya_rekomendasi
+kasih ide jaket untuk hadiah dong,tanya_rekomendasi
+cocok gak jaket untuk acara outdoor,tanya_rekomendasi
+kaus kelas mana yang kamu rekomendasikan untuk harian,tanya_rekomendasi
+saran bahan baju kerja untuk cuaca panas,tanya_rekomendasi
+enaknya jaket pakai apa kalau sering kehujanan,tanya_rekomendasi
+rompi yang nyaman buat aktivitas luar ruangan apa,tanya_rekomendasi
+kak tolong pilihkan kain jaket yang ringan,tanya_rekomendasi
+model jaket angkatan apa yang laku keras,tanya_terlaris
+varian kaos komunitas yang jadi favorit pembeli apa,tanya_terlaris
+yang paling populer untuk kaus kelas yang mana,tanya_terlaris
+bahan jaket bomber terlaris di toko ini,tanya_terlaris
+pelanggan biasanya paling banyak ambil rompi jenis apa,tanya_terlaris
+baju kerja best seller bulan lalu apa,tanya_terlaris
+kain jaket bomber nomor satu dari penjualan apa,tanya_terlaris
+mau lihat peringkat penjualan seragam kantor,tanya_terlaris
+versi kaos yang paling diminati konsumen,tanya_terlaris
+jersey yang paling banyak dibeli tahun ini apa,tanya_terlaris
+kemeja mana yang penjualannya tertinggi,tanya_terlaris
+apa bestseller buat kategori rompi,tanya_terlaris
+model kaos yang paling sering laku apa,tanya_terlaris
+rompi sing paling laris sing endi,tanya_terlaris
+produk kaos komunitas yang paling ramai peminatnya apa,tanya_terlaris
+jaket angkatan yang sering dipesan komunitas apa,tanya_terlaris
+mana yang paling laku di kategori jersey basket,tanya_terlaris
+pelanggan banyak pilih kemeja model apa,tanya_terlaris
+seragam paling hits di sini yang mana,tanya_terlaris
+minta urutan kaos panitia dari yang paling laris,tanya_terlaris
+model wearpack apa yang laku keras,tanya_terlaris
+varian jaket bomber yang jadi favorit pembeli apa,tanya_terlaris
+yang paling populer untuk jersey futsal yang mana,tanya_terlaris
+bahan wearpack terlaris di toko ini,tanya_terlaris
+pelanggan biasanya paling banyak ambil kaos panitia jenis apa,tanya_terlaris
+jersey futsal best seller bulan lalu apa,tanya_terlaris
+kain jaket nomor satu dari penjualan apa,tanya_terlaris
+mau lihat peringkat penjualan wearpack,tanya_terlaris
+versi PDH yang paling diminati konsumen,tanya_terlaris
+almamater yang paling banyak dibeli tahun ini apa,tanya_terlaris
+jaket angkatan mana yang penjualannya tertinggi,tanya_terlaris
+apa bestseller buat kategori PDH,tanya_terlaris
+model seragam yang paling sering laku apa,tanya_terlaris
+seragam kantor sing paling laris sing endi,tanya_terlaris
+produk PDL yang paling ramai peminatnya apa,tanya_terlaris
+jersey futsal yang sering dipesan komunitas apa,tanya_terlaris
+mana yang paling laku di kategori hoodie,tanya_terlaris
+pelanggan banyak pilih kaos komunitas model apa,tanya_terlaris
+jersey paling hits di sini yang mana,tanya_terlaris
+minta urutan jaket angkatan dari yang paling laris,tanya_terlaris
+model hoodie apa yang laku keras,tanya_terlaris
+varian wearpack yang jadi favorit pembeli apa,tanya_terlaris
+yang paling populer untuk jaket angkatan yang mana,tanya_terlaris
+bahan PDH terlaris di toko ini,tanya_terlaris
+pelanggan biasanya paling banyak ambil kaos jenis apa,tanya_terlaris
+kaos panitia best seller bulan lalu apa,tanya_terlaris
+kain kaus kelas nomor satu dari penjualan apa,tanya_terlaris
+mau lihat peringkat penjualan PDL,tanya_terlaris
+versi jersey futsal yang paling diminati konsumen,tanya_terlaris
+wearpack yang paling banyak dibeli tahun ini apa,tanya_terlaris
+kaus kelas mana yang penjualannya tertinggi,tanya_terlaris
+apa bestseller buat kategori kaus kelas,tanya_terlaris
+model hoodie yang paling sering laku apa,tanya_terlaris
+kemeja sing paling laris sing endi,tanya_terlaris
+produk seragam yang paling ramai peminatnya apa,tanya_terlaris
+wearpack yang sering dipesan komunitas apa,tanya_terlaris
+mana yang paling laku di kategori kaos,tanya_terlaris
+pelanggan banyak pilih wearpack model apa,tanya_terlaris
+kaos komunitas paling hits di sini yang mana,tanya_terlaris
+minta urutan PDL dari yang paling laris,tanya_terlaris
+model almamater apa yang laku keras,tanya_terlaris
+varian PDL yang jadi favorit pembeli apa,tanya_terlaris
+yang paling populer untuk baju kerja yang mana,tanya_terlaris
+bahan almamater terlaris di toko ini,tanya_terlaris
+pelanggan biasanya paling banyak ambil jersey jenis apa,tanya_terlaris
+jersey best seller bulan lalu apa,tanya_terlaris
+kain jaket angkatan nomor satu dari penjualan apa,tanya_terlaris
+mau lihat peringkat penjualan PDH,tanya_terlaris
+versi kaos panitia yang paling diminati konsumen,tanya_terlaris
+kaos panitia yang paling banyak dibeli tahun ini apa,tanya_terlaris
+baju kerja mana yang penjualannya tertinggi,tanya_terlaris
+apa bestseller buat kategori hoodie,tanya_terlaris
+model wearpack yang paling sering laku apa,tanya_terlaris
+hoodie sing paling laris sing endi,tanya_terlaris
+produk PDH yang paling ramai peminatnya apa,tanya_terlaris
+seragam yang sering dipesan komunitas apa,tanya_terlaris
+mana yang paling laku di kategori jaket angkatan,tanya_terlaris
+pelanggan banyak pilih jersey futsal model apa,tanya_terlaris
+kaos paling hits di sini yang mana,tanya_terlaris
+minta urutan jersey dari yang paling laris,tanya_terlaris
+ada jual PDL juga kah,tanya_produk
+terima pembuatan jaket gak,tanya_produk
+katalog jersey basket boleh lihat,tanya_produk
+selain kartu panitia toko ini produksi apa lagi,tanya_produk
+minta daftar produk termasuk baju kerja,tanya_produk
+apa ada layanan pembuatan kaos di sini,tanya_produk
+jaket angkatan termasuk yang bisa dibuat di sini,tanya_produk
+kalian menyediakan jersey atau tidak,tanya_produk
+produksi jersey basket juga ya,tanya_produk
+punya koleksi kaos panitia apa aja,tanya_produk
+jaket angkatan ada di katalog ga,tanya_produk
+apa kalian cuma bikin kaos,tanya_produk
+mau cek jenis PDH yang dijual,tanya_produk
+contoh produk kaos panitia bisa dilihat di mana,tanya_produk
+ada barang lain di luar baju kerja gak,tanya_produk
+bisa lihat katalog lengkap selain PDL,tanya_produk
+kartu panitia tersedia di konveksi ini kah,tanya_produk
+nang kene ono seragam ta,tanya_produk
+apa konveksi menerima orderan jersey basket juga,tanya_produk
+boleh lihat daftar model kartu panitia yang tersedia,tanya_produk
+ada jual kaos juga kah,tanya_produk
+terima pembuatan kartu panitia gak,tanya_produk
+katalog tali ID boleh lihat,tanya_produk
+selain hoodie toko ini produksi apa lagi,tanya_produk
+minta daftar produk termasuk kaus kelas,tanya_produk
+apa ada layanan pembuatan jersey di sini,tanya_produk
+jaket bomber termasuk yang bisa dibuat di sini,tanya_produk
+kalian menyediakan kaus kelas atau tidak,tanya_produk
+produksi jaket bomber juga ya,tanya_produk
+punya koleksi kaos komunitas apa aja,tanya_produk
+jersey basket ada di katalog ga,tanya_produk
+apa kalian cuma bikin kaus kelas,tanya_produk
+mau cek jenis jersey yang dijual,tanya_produk
+contoh produk jersey basket bisa dilihat di mana,tanya_produk
+ada barang lain di luar wearpack gak,tanya_produk
+bisa lihat katalog lengkap selain kaos komunitas,tanya_produk
+kaos tersedia di konveksi ini kah,tanya_produk
+nang kene ono baju kerja ta,tanya_produk
+apa konveksi menerima orderan kaos panitia juga,tanya_produk
+boleh lihat daftar model jersey yang tersedia,tanya_produk
+ada jual ID Card juga kah,tanya_produk
+terima pembuatan baju kerja gak,tanya_produk
+katalog rompi boleh lihat,tanya_produk
+selain kaos komunitas toko ini produksi apa lagi,tanya_produk
+minta daftar produk termasuk lanyard,tanya_produk
+apa ada layanan pembuatan kemeja di sini,tanya_produk
+hoodie termasuk yang bisa dibuat di sini,tanya_produk
+kalian menyediakan jaket angkatan atau tidak,tanya_produk
+produksi baju kerja juga ya,tanya_produk
+punya koleksi almamater apa aja,tanya_produk
+ID Card ada di katalog ga,tanya_produk
+apa kalian cuma bikin jaket,tanya_produk
+mau cek jenis kemeja yang dijual,tanya_produk
+contoh produk kaos komunitas bisa dilihat di mana,tanya_produk
+ada barang lain di luar jersey gak,tanya_produk
+bisa lihat katalog lengkap selain seragam,tanya_produk
+kaus kelas tersedia di konveksi ini kah,tanya_produk
+nang kene ono jersey basket ta,tanya_produk
+apa konveksi menerima orderan kaus kelas juga,tanya_produk
+boleh lihat daftar model kaos komunitas yang tersedia,tanya_produk
+ada jual baju kerja juga kah,tanya_produk
+terima pembuatan rompi gak,tanya_produk
+katalog kaos boleh lihat,tanya_produk
+selain seragam kantor toko ini produksi apa lagi,tanya_produk
+minta daftar produk termasuk PDH,tanya_produk
+apa ada layanan pembuatan jersey basket di sini,tanya_produk
+lanyard termasuk yang bisa dibuat di sini,tanya_produk
+kalian menyediakan jersey futsal atau tidak,tanya_produk
+produksi rompi juga ya,tanya_produk
+punya koleksi kartu panitia apa aja,tanya_produk
+kaos ada di katalog ga,tanya_produk
+apa kalian cuma bikin kemeja,tanya_produk
+mau cek jenis almamater yang dijual,tanya_produk
+contoh produk rompi bisa dilihat di mana,tanya_produk
+bisa bikin jaket cuma satu biji,tanya_minimum
+minimal pesan jaket harus berapa buah,tanya_minimum
+ada batas bawah pemesanan baju kerja gak,tanya_minimum
+order jersey futsal sedikit boleh ga,tanya_minimum
+jumlah terkecil bikin PDH di sini berapa,tanya_minimum
+boleh pesan jaket bomber kurang dari selusin,tanya_minimum
+menerima jersey futsal eceran tidak,tanya_minimum
+minimum quantity kartu panitia berapa,tanya_minimum
+kalau jaket lima pcs saja bisa dilayani,tanya_minimum
+min order almamater untuk desain sama berapa,tanya_minimum
+rompi harus pesan banyak sekaligus ya,tanya_minimum
+bisa buat lanyard satuan untuk sampel,tanya_minimum
+ada minimal jumlah PDH per warna,tanya_minimum
+kaos panitia paling sedikit order berapa orang,tanya_minimum
+berapa moq untuk PDH dong,tanya_minimum
+nek almamater siji wae iso,tanya_minimum
+pesen kemeja harus satu lusin gak,tanya_minimum
+jumlah minimum pemesanan lanyard itu per warna kah,tanya_minimum
+wajib pesan PDH di atas sepuluh kah,tanya_minimum
+baju kerja satu potong aja bisa dibuat,tanya_minimum
+minimal beli PDH brp biji,tanya_minimum
+kalau cuma dua jersey basket diterima gak,tanya_minimum
+bisa bikin jersey futsal cuma satu biji,tanya_minimum
+minimal pesan tali ID harus berapa buah,tanya_minimum
+ada batas bawah pemesanan jaket bomber gak,tanya_minimum
+order jersey sedikit boleh ga,tanya_minimum
+jumlah terkecil bikin almamater di sini berapa,tanya_minimum
+boleh pesan lanyard kurang dari selusin,tanya_minimum
+menerima rompi eceran tidak,tanya_minimum
+minimum quantity baju kerja berapa,tanya_minimum
+kalau baju kerja lima pcs saja bisa dilayani,tanya_minimum
+min order kaos komunitas untuk desain sama berapa,tanya_minimum
+jersey futsal harus pesan banyak sekaligus ya,tanya_minimum
+bisa buat ID Card satuan untuk sampel,tanya_minimum
+ada minimal jumlah kemeja per warna,tanya_minimum
+seragam kantor paling sedikit order berapa orang,tanya_minimum
+berapa moq untuk kemeja dong,tanya_minimum
+nek lanyard siji wae iso,tanya_minimum
+pesen kaos harus satu lusin gak,tanya_minimum
+jumlah minimum pemesanan seragam itu per ukuran kah,tanya_minimum
+wajib pesan jersey futsal di atas sepuluh kah,tanya_minimum
+rompi satu potong aja bisa dibuat,tanya_minimum
+minimal beli jersey brp biji,tanya_minimum
+kalau cuma dua wearpack diterima gak,tanya_minimum
+bisa bikin PDH cuma satu biji,tanya_minimum
+minimal pesan wearpack harus berapa buah,tanya_minimum
+ada batas bawah pemesanan jersey basket gak,tanya_minimum
+order kaus kelas sedikit boleh ga,tanya_minimum
+jumlah terkecil bikin kaus kelas di sini berapa,tanya_minimum
+boleh pesan kaus kelas kurang dari selusin,tanya_minimum
+menerima kaos panitia eceran tidak,tanya_minimum
+minimum quantity kemeja berapa,tanya_minimum
+kalau lanyard lima pcs saja bisa dilayani,tanya_minimum
+min order jaket angkatan untuk desain sama berapa,tanya_minimum
+seragam kantor harus pesan banyak sekaligus ya,tanya_minimum
+bisa buat PDL satuan untuk sampel,tanya_minimum
+ada minimal jumlah jaket angkatan per warna,tanya_minimum
+rompi paling sedikit order berapa orang,tanya_minimum
+berapa moq untuk seragam kantor dong,tanya_minimum
+nek kaus kelas siji wae iso,tanya_minimum
+pesen hoodie harus satu lusin gak,tanya_minimum
+jumlah minimum pemesanan tali ID itu per desain kah,tanya_minimum
+wajib pesan jersey basket di atas sepuluh kah,tanya_minimum
+kartu panitia satu lembar aja bisa dibuat,tanya_minimum
+minimal beli jersey basket brp biji,tanya_minimum
+kalau cuma dua tali ID diterima gak,tanya_minimum
+bisa bikin lanyard cuma satu biji,tanya_minimum
+minimal pesan kaus kelas harus berapa buah,tanya_minimum
+ada batas bawah pemesanan jaket angkatan gak,tanya_minimum
+order jaket angkatan sedikit boleh ga,tanya_minimum
+jumlah terkecil bikin lanyard di sini berapa,tanya_minimum
+boleh pesan jaket angkatan kurang dari selusin,tanya_minimum
+menerima hoodie eceran tidak,tanya_minimum
+minimum quantity kaus kelas berapa,tanya_minimum
+kalau kemeja lima pcs saja bisa dilayani,tanya_minimum
+min order tali ID untuk desain sama berapa,tanya_minimum
+PDH harus pesan banyak sekaligus ya,tanya_minimum
+bisa buat kaos panitia satuan untuk sampel,tanya_minimum
+ada minimal jumlah jersey basket per warna,tanya_minimum
+kaus kelas paling sedikit order berapa orang,tanya_minimum
+berapa moq untuk rompi dong,tanya_minimum
+nek kemeja siji wae iso,tanya_minimum
+pesen jersey futsal harus satu lusin gak,tanya_minimum
+jumlah minimum pemesanan kaos itu per ukuran kah,tanya_minimum
+wajib pesan kaos di atas sepuluh kah,tanya_minimum
+jersey basket satu potong aja bisa dibuat,tanya_minimum
+berapa hari kerja buat jahit jersey,tanya_pengerjaan
+jersey bisa selesai dalam seminggu,tanya_pengerjaan
+pesan jersey futsal sekarang jadinya tanggal berapa,tanya_pengerjaan
+ada opsi express untuk pengerjaan PDL,tanya_pengerjaan
+berapa lama nunggu kartu panitia sampai beres,tanya_pengerjaan
+deadline lanyard minggu depan bisa keburu,tanya_pengerjaan
+estimasi waktu produksi 50 jaket bomber,tanya_pengerjaan
+bikin wearpack butuh waktu berapa minggu,tanya_pengerjaan
+tali ID bisa rampung sebelum hari sabtu,tanya_pengerjaan
+mau tanya lama pembuatan jersey futsal,tanya_pengerjaan
+kapan PDH siap diambil kalau pesan sekarang,tanya_pengerjaan
+jaket bomber bisa dikebut jadi tiga hari gak,tanya_pengerjaan
+jadwal penyelesaian pesanan almamater kapan,tanya_pengerjaan
+durasi pengerjaan kaus kelas normal berapa hari,tanya_pengerjaan
+jaket bomber kira kira ready kapan,tanya_pengerjaan
+proses cetak kaos komunitas makan waktu lama gak,tanya_pengerjaan
+ID Card iso rampung sesuk ta,tanya_pengerjaan
+berapa lama dari acc sampai PDL selesai,tanya_pengerjaan
+kira kira sempat gak bikin jaket angkatan sebelum lebaran,tanya_pengerjaan
+minta estimasi tanggal selesai wearpack,tanya_pengerjaan
+ada layanan kilat buat hoodie,tanya_pengerjaan
+lead time produksi jaket angkatan berapa,tanya_pengerjaan
+berapa hari kerja buat jahit wearpack,tanya_pengerjaan
+rompi bisa selesai dalam seminggu,tanya_pengerjaan
+pesan seragam kantor sekarang jadinya tanggal berapa,tanya_pengerjaan
+ada opsi express untuk pengerjaan kemeja,tanya_pengerjaan
+berapa lama nunggu jaket bomber sampai beres,tanya_pengerjaan
+deadline kaos komunitas minggu depan bisa keburu,tanya_pengerjaan
+estimasi waktu produksi 12 rompi,tanya_pengerjaan
+bikin seragam butuh waktu berapa minggu,tanya_pengerjaan
+ID Card bisa rampung sebelum hari sabtu,tanya_pengerjaan
+mau tanya lama pembuatan kaos,tanya_pengerjaan
+kapan kartu panitia siap diambil kalau pesan sekarang,tanya_pengerjaan
+kartu panitia bisa dikebut jadi tiga hari gak,tanya_pengerjaan
+jadwal penyelesaian pesanan jersey basket kapan,tanya_pengerjaan
+durasi pengerjaan hoodie normal berapa hari,tanya_pengerjaan
+hoodie kira kira ready kapan,tanya_pengerjaan
+proses cetak kaos makan waktu lama gak,tanya_pengerjaan
+rompi iso rampung sesuk ta,tanya_pengerjaan
+berapa lama dari acc sampai jersey basket selesai,tanya_pengerjaan
+kira kira sempat gak bikin kartu panitia sebelum lebaran,tanya_pengerjaan
+minta estimasi tanggal selesai jaket,tanya_pengerjaan
+ada layanan kilat buat baju kerja,tanya_pengerjaan
+lead time produksi kemeja berapa,tanya_pengerjaan
+berapa hari kerja buat cetak tali ID,tanya_pengerjaan
+tali ID bisa selesai dalam seminggu,tanya_pengerjaan
+pesan rompi sekarang jadinya tanggal berapa,tanya_pengerjaan
+ada opsi express untuk pengerjaan ID Card,tanya_pengerjaan
+berapa lama nunggu hoodie sampai beres,tanya_pengerjaan
+deadline seragam minggu depan bisa keburu,tanya_pengerjaan
+estimasi waktu produksi 100 jaket,tanya_pengerjaan
+bikin jersey futsal butuh waktu berapa minggu,tanya_pengerjaan
+jaket bomber bisa rampung sebelum hari sabtu,tanya_pengerjaan
+mau tanya lama pembuatan kaos komunitas,tanya_pengerjaan
+kapan lanyard siap diambil kalau pesan sekarang,tanya_pengerjaan
+kaus kelas bisa dikebut jadi tiga hari gak,tanya_pengerjaan
+jadwal penyelesaian pesanan PDL kapan,tanya_pengerjaan
+durasi pengerjaan kemeja normal berapa hari,tanya_pengerjaan
+kartu panitia kira kira ready kapan,tanya_pengerjaan
+proses cetak jersey futsal makan waktu lama gak,tanya_pengerjaan
+seragam kantor iso rampung sesuk ta,tanya_pengerjaan
+berapa lama dari acc sampai jersey selesai,tanya_pengerjaan
+kira kira sempat gak bikin PDL sebelum lebaran,tanya_pengerjaan
+minta estimasi tanggal selesai seragam,tanya_pengerjaan
+ada layanan kilat buat ID Card,tanya_pengerjaan
+lead time produksi jersey berapa,tanya_pengerjaan
+berapa hari kerja buat jahit PDH,tanya_pengerjaan
+jaket bomber bisa selesai dalam seminggu,tanya_pengerjaan
+pesan kaos komunitas sekarang jadinya tanggal berapa,tanya_pengerjaan
+ada opsi express untuk pengerjaan almamater,tanya_pengerjaan
+berapa lama nunggu kaos panitia sampai beres,tanya_pengerjaan
+deadline jaket bomber minggu depan bisa keburu,tanya_pengerjaan
+estimasi waktu produksi 24 lanyard,tanya_pengerjaan
+bikin PDH butuh waktu berapa minggu,tanya_pengerjaan
+kemeja bisa rampung sebelum hari sabtu,tanya_pengerjaan
+mau tanya lama pembuatan hoodie,tanya_pengerjaan
+kapan jersey siap diambil kalau pesan sekarang,tanya_pengerjaan
+jersey futsal bisa dikebut jadi tiga hari gak,tanya_pengerjaan
+jadwal penyelesaian pesanan PDH kapan,tanya_pengerjaan
+durasi pengerjaan jersey basket normal berapa hari,tanya_pengerjaan
+seragam kira kira ready kapan,tanya_pengerjaan
+proses cetak almamater makan waktu lama gak,tanya_pengerjaan
+kaus kelas iso rampung sesuk ta,tanya_pengerjaan
+berapa lama dari acc sampai jaket angkatan selesai,tanya_pengerjaan
+kira kira sempat gak bikin kaos panitia sebelum lebaran,tanya_pengerjaan
+minta estimasi tanggal selesai kaos panitia,tanya_pengerjaan
+bisa bantu gambar desain jersey futsal,tanya_desain
+file desain kaos komunitas harus bentuk apa,tanya_desain
+boleh upload logo untuk kaos panitia di mana,tanya_desain
+kalau desain seragam belum ada dibantu gak,tanya_desain
+bisa lihat preview kaus kelas sebelum dicetak,tanya_desain
+revisi gambar seragam ada batasnya,tanya_desain
+kemeja boleh pakai design dari saya,tanya_desain
+untuk jersey futsal logo bisa di dada kiri,tanya_desain
+mockup jaket bomber dibuat siapa,tanya_desain
+gimana cara acc gambar jaket bomber,tanya_desain
+boleh kirim artwork jaket angkatan lewat pdf,tanya_desain
+resolusi gambar jaket harus berapa,tanya_desain
+jaket boleh cetak nama beda beda,tanya_desain
+bisa ubah posisi tulisan di hoodie,tanya_desain
+gambar wearpack bisa pakai file png gak,tanya_desain
+tata letak desain baju kerja bisa request,tanya_desain
+perlu persetujuan desain seragam kantor dulu ya,tanya_desain
+desain kaos panitia dari canva diterima gak,tanya_desain
+apa bisa minta sketsa jaket bomber dulu,tanya_desain
+logo jaket harus vektor atau foto boleh,tanya_desain
+nek gambar kaus kelas tak kirim dewe piye,tanya_desain
+mau ganti warna desain kaos komunitas sebelum acc,tanya_desain
+bisa bantu gambar desain wearpack,tanya_desain
+file desain PDL harus bentuk apa,tanya_desain
+boleh upload logo untuk rompi di mana,tanya_desain
+kalau desain jaket angkatan belum ada dibantu gak,tanya_desain
+bisa lihat preview kemeja sebelum dicetak,tanya_desain
+revisi gambar baju kerja ada batasnya,tanya_desain
+kaos boleh pakai design dari saya,tanya_desain
+untuk jersey logo bisa di dada kiri,tanya_desain
+mockup almamater dibuat siapa,tanya_desain
+gimana cara acc gambar kaos,tanya_desain
+boleh kirim artwork seragam kantor lewat pdf,tanya_desain
+resolusi gambar seragam kantor harus berapa,tanya_desain
+seragam kantor boleh cetak nama beda beda,tanya_desain
+bisa ubah posisi tulisan di jersey futsal,tanya_desain
+gambar kaos panitia bisa pakai file png gak,tanya_desain
+tata letak desain kaos panitia bisa request,tanya_desain
+perlu persetujuan desain PDL dulu ya,tanya_desain
+desain kaos komunitas dari canva diterima gak,tanya_desain
+apa bisa minta sketsa kaos dulu,tanya_desain
+logo kaus kelas harus vektor atau foto boleh,tanya_desain
+nek gambar jaket bomber tak kirim dewe piye,tanya_desain
+mau ganti warna desain almamater sebelum acc,tanya_desain
+bisa bantu gambar desain jersey basket,tanya_desain
+file desain hoodie harus bentuk apa,tanya_desain
+boleh upload logo untuk jaket angkatan di mana,tanya_desain
+kalau desain PDH belum ada dibantu gak,tanya_desain
+bisa lihat preview wearpack sebelum dicetak,tanya_desain
+revisi gambar hoodie ada batasnya,tanya_desain
+jaket boleh pakai design dari saya,tanya_desain
+untuk almamater logo bisa di dada kiri,tanya_desain
+mockup PDH dibuat siapa,tanya_desain
+gimana cara acc gambar baju kerja,tanya_desain
+boleh kirim artwork jersey futsal lewat pdf,tanya_desain
+resolusi gambar kemeja harus berapa,tanya_desain
+PDL boleh cetak nama beda beda,tanya_desain
+bisa ubah posisi tulisan di kaos panitia,tanya_desain
+gambar jaket bomber bisa pakai file png gak,tanya_desain
+tata letak desain PDL bisa request,tanya_desain
+perlu persetujuan desain jaket bomber dulu ya,tanya_desain
+desain PDH dari canva diterima gak,tanya_desain
+apa bisa minta sketsa kaus kelas dulu,tanya_desain
+logo PDH harus vektor atau foto boleh,tanya_desain
+nek gambar jaket tak kirim dewe piye,tanya_desain
+mau ganti warna desain kemeja sebelum acc,tanya_desain
+bisa bantu gambar desain PDH,tanya_desain
+file desain kaos harus bentuk apa,tanya_desain
+boleh upload logo untuk jersey basket di mana,tanya_desain
+kalau desain jersey belum ada dibantu gak,tanya_desain
+bisa lihat preview jaket angkatan sebelum dicetak,tanya_desain
+revisi gambar almamater ada batasnya,tanya_desain
+hoodie boleh pakai design dari saya,tanya_desain
+untuk jaket logo bisa di dada kiri,tanya_desain
+mockup jaket angkatan dibuat siapa,tanya_desain
+gimana cara acc gambar almamater,tanya_desain
+boleh kirim artwork almamater lewat pdf,tanya_desain
+resolusi gambar PDL harus berapa,tanya_desain
+baju kerja boleh cetak nama beda beda,tanya_desain
+bisa ubah posisi tulisan di wearpack,tanya_desain
+gambar hoodie bisa pakai file png gak,tanya_desain
+tata letak desain almamater bisa request,tanya_desain
+perlu persetujuan desain jersey dulu ya,tanya_desain
+desain baju kerja dari canva diterima gak,tanya_desain
+apa bisa minta sketsa seragam kantor dulu,tanya_desain
+logo kaos harus vektor atau foto boleh,tanya_desain
+ongkos kirim jaket ke malang berapa,tanya_pengiriman
+kemeja bisa diantar ke rumah,tanya_pengiriman
+ambil rompi langsung di toko boleh,tanya_pengiriman
+pakai kurir apa buat ngirim jersey futsal,tanya_pengiriman
+bisa kirim kaus kelas ke luar jawa,tanya_pengiriman
+wearpack dikirim ke dua tempat bisa,tanya_pengiriman
+cara cek resi paket wearpack gimana,tanya_pengiriman
+kalau rompi sudah jadi ambilnya di mana,tanya_pengiriman
+wearpack boleh dijemput ojek online,tanya_pengiriman
+bisa antar kaus kelas ke alamat kantor,tanya_pengiriman
+almamater dikirim lewat jasa apa,tanya_pengiriman
+ekspedisi untuk paket jaket ada apa aja,tanya_pengiriman
+boleh orang lain ambil kaos saya,tanya_pengiriman
+berapa ongkir kartu panitia untuk luar kota,tanya_pengiriman
+seragam kantor bisa sampai lokasi acara gak,tanya_pengiriman
+biaya pengiriman kaos panitia ditanggung siapa,tanya_pengiriman
+PDL iso dikirim nang sidoarjo,tanya_pengiriman
+bisa ambil sendiri lanyard hari minggu,tanya_pengiriman
+opsi pengantaran jersey basket tersedia apa aja,tanya_pengiriman
+jersey basket bisa dikirim via kargo,tanya_pengiriman
+kalo kemeja sudah selesai boleh dijemput teman,tanya_pengiriman
+pengambilan jaket bisa diwakilkan kah,tanya_pengiriman
+ongkos kirim PDH ke malang berapa,tanya_pengiriman
+kaos bisa diantar ke rumah,tanya_pengiriman
+ambil hoodie langsung di toko boleh,tanya_pengiriman
+pakai kurir apa buat ngirim jersey basket,tanya_pengiriman
+bisa kirim PDL ke luar jawa,tanya_pengiriman
+tali ID dikirim ke dua tempat bisa,tanya_pengiriman
+cara cek resi paket kemeja gimana,tanya_pengiriman
+kalau kaos sudah jadi ambilnya di mana,tanya_pengiriman
+baju kerja boleh dijemput ojek online,tanya_pengiriman
+bisa antar jersey ke alamat kantor,tanya_pengiriman
+seragam dikirim lewat jasa apa,tanya_pengiriman
+ekspedisi untuk paket jaket angkatan ada apa aja,tanya_pengiriman
+boleh orang lain ambil kemeja saya,tanya_pengiriman
+berapa ongkir jaket bomber untuk luar kota,tanya_pengiriman
+kemeja bisa sampai lokasi acara gak,tanya_pengiriman
+biaya pengiriman wearpack ditanggung siapa,tanya_pengiriman
+jersey futsal iso dikirim nang sidoarjo,tanya_pengiriman
+bisa ambil sendiri jaket bomber hari minggu,tanya_pengiriman
+opsi pengantaran wearpack tersedia apa aja,tanya_pengiriman
+kartu panitia bisa dikirim via kargo,tanya_pengiriman
+kalo PDL sudah selesai boleh dijemput teman,tanya_pengiriman
+pengambilan ID Card bisa diwakilkan kah,tanya_pengiriman
+ongkos kirim almamater ke malang berapa,tanya_pengiriman
+ID Card bisa diantar ke rumah,tanya_pengiriman
+ambil kemeja langsung di toko boleh,tanya_pengiriman
+pakai kurir apa buat ngirim kaos komunitas,tanya_pengiriman
+bisa kirim kaos panitia ke luar jawa,tanya_pengiriman
+PDH dikirim ke dua tempat bisa,tanya_pengiriman
+cara cek resi paket kaos panitia gimana,tanya_pengiriman
+kalau kaos panitia sudah jadi ambilnya di mana,tanya_pengiriman
+jersey basket boleh dijemput ojek online,tanya_pengiriman
+bisa antar seragam ke alamat kantor,tanya_pengiriman
+jersey dikirim lewat jasa apa,tanya_pengiriman
+ekspedisi untuk paket rompi ada apa aja,tanya_pengiriman
+boleh orang lain ambil lanyard saya,tanya_pengiriman
+berapa ongkir seragam untuk luar kota,tanya_pengiriman
+ID Card bisa sampai lokasi acara gak,tanya_pengiriman
+biaya pengiriman jaket bomber ditanggung siapa,tanya_pengiriman
+rompi iso dikirim nang sidoarjo,tanya_pengiriman
+bisa ambil sendiri wearpack hari minggu,tanya_pengiriman
+opsi pengantaran kaus kelas tersedia apa aja,tanya_pengiriman
+jaket angkatan bisa dikirim via kargo,tanya_pengiriman
+kalo seragam sudah selesai boleh dijemput teman,tanya_pengiriman
+pengambilan jersey futsal bisa diwakilkan kah,tanya_pengiriman
+ongkos kirim wearpack ke malang berapa,tanya_pengiriman
+jersey basket bisa diantar ke rumah,tanya_pengiriman
+ambil almamater langsung di toko boleh,tanya_pengiriman
+pakai kurir apa buat ngirim kaus kelas,tanya_pengiriman
+bisa kirim seragam ke luar jawa,tanya_pengiriman
+jersey dikirim ke dua tempat bisa,tanya_pengiriman
+cara cek resi paket seragam kantor gimana,tanya_pengiriman
+kalau seragam sudah jadi ambilnya di mana,tanya_pengiriman
+seragam kantor boleh dijemput ojek online,tanya_pengiriman
+bisa antar kaos panitia ke alamat kantor,tanya_pengiriman
+hoodie dikirim lewat jasa apa,tanya_pengiriman
+ekspedisi untuk paket almamater ada apa aja,tanya_pengiriman
+boleh orang lain ambil jaket saya,tanya_pengiriman
+berapa ongkir almamater untuk luar kota,tanya_pengiriman
+lanyard bisa sampai lokasi acara gak,tanya_pengiriman
+biaya pengiriman jersey basket ditanggung siapa,tanya_pengiriman
+kaos panitia iso dikirim nang sidoarjo,tanya_pengiriman
+bisa ambil sendiri jaket angkatan hari minggu,tanya_pengiriman
+opsi pengantaran PDH tersedia apa aja,tanya_pengiriman
+seragam kantor bisa dikirim via kargo,tanya_pengiriman

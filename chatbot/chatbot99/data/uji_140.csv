@@ -1,0 +1,141 @@
+text,intent
+Fix ya min ambil 27 jersey buat anak basket,buat_pesanan
+Catat atas nama BEM dua lusin kaus hitam,buat_pesanan
+Tolong proses 45 tali ID sekalian kartunya,buat_pesanan
+Saya jadi ambil yang hoodie lima belas potong,buat_pesanan
+Bikinin kami seragam montir untuk sebelas orang,buat_pesanan
+Kak masukin ke pesanan saya 6 kemeja L,buat_pesanan
+Mau pesen kaos 18 sama rompi 4 ya,buat_pesanan
+Kami hendak memesan jas almamater untuk mahasiswa baru,buat_pesanan
+Tulung gawekno kaos kelas telung puluh biji,buat_pesanan
+Mulaiin orderan baru buat tim voli kami dong,buat_pesanan
+Rompi yang di foto itu dari kain apa min,tanya_bahan
+Oxford sama drill beda teksturnya di mana,tanya_bahan
+Komposisi katun bambunya gimana,tanya_bahan
+Jaketnya tersedia dalam versi parasut juga kah,tanya_bahan
+Ada berapa varian kain yang bisa dipilih untuk wearpack,tanya_bahan
+PDL kalian pakai jenis tekstil apa,tanya_bahan
+Dryfit pique itu bahannya seperti apa ya,tanya_bahan
+Kak boleh lihat swatch kain kemejanya,tanya_bahan
+Kain jerseyne jenis opo ae,tanya_bahan
+Punya stok bahan Nagata buat PDH gak,tanya_bahan
+Kalau dada 108 cm masuk nomor berapa,tanya_ukuran
+Boleh lihat panduan size untuk anak SMP,tanya_ukuran
+Panjang badan buat yang dobel XL berapa senti,tanya_ukuran
+Ada potongan jumbo sampai 4XL untuk PDL,tanya_ukuran
+Min dimensi kartu panitianya segede KTP kah,tanya_ukuran
+Lebar bahu jaket medium berapa,tanya_ukuran
+Sama sama L apakah kaus dan jersey ukurannya identik,tanya_ukuran
+Bisa minta ukurane kaose sing paling gede,tanya_ukuran
+Kemeja paling kecil muat lingkar dada berapa,tanya_ukuran
+Aku mau cocokin ukuran dulu ada tabelnya nggak,tanya_ukuran
+Aku pelanggan baru mulai dari mana kalau mau bikin seragam,tanya_cara_order
+Apa saja yang harus disiapkan sebelum pesan satu kelas,tanya_cara_order
+Pemesanan via website ini urutannya bagaimana,tanya_cara_order
+Sesudah masukin jumlah langkah berikutnya apa min,tanya_cara_order
+Mau tanya tata cara pengajuan order kampus,tanya_cara_order
+Ada panduan buat yang baru pertama kali order gak,tanya_cara_order
+Gimana biar permintaan kami tercatat jadi pesanan,tanya_cara_order
+Nek arep pesen prosedure piye,tanya_cara_order
+Apakah pemesanan bisa dilakukan sepenuhnya lewat chat,tanya_cara_order
+Form apa yang harus kuisi untuk mulai order,tanya_cara_order
+Kalau dana baru turun separuh boleh bayar segitu dulu,tanya_dp
+Sisa tagihan jatuh tempo kapan ya,tanya_dp
+Ada cicilan buat uang mukanya kah,tanya_dp
+Apakah perlu transfer dulu supaya mulai dijahit,tanya_dp
+Panjar yang diminta dari nilai pesanan berapa persen,tanya_dp
+Boleh bayar full pas barang sudah di tangan,tanya_dp
+Bayare iso dicicil ta kak,tanya_dp
+Pelunasannya bisa lewat rekening bank mana,tanya_dp
+Ketentuan pembayaran untuk order instansi seperti apa,tanya_dp
+Kalau DP empat puluh persen bisa diproses gak,tanya_dp
+Minta rincian anggaran untuk rompi 36 orang,tanya_harga
+Kaos anak kelas kena berapaan sebiji,tanya_harga
+Kalau ditambah sablon belakang naik berapa rupiah,tanya_harga
+Ada diskon kuantitas untuk pembelian partai besar,tanya_harga
+Kemeja bordir habis berapa per orang,tanya_harga
+Piro regane jersey sak lusin,tanya_harga
+Boleh kirim penawaran harga kartu peserta sebanyak 250 buah,tanya_harga
+Mau cek kisaran biaya produksi jaket dulu,tanya_harga
+Budget 80 ribu per potong cukup buat PDH gak,tanya_harga
+Harga yang tertera sudah termasuk cetak nama belum,tanya_harga
+Permisi ada yang online,lainnya
+Selamat sore saya Dimas dari OSIS,lainnya
+Sebentar aku rapat dulu,lainnya
+Sip infonya sudah cukup terima kasih,lainnya
+Maaf tadi salah ketik,lainnya
+Cek satu dua kedengaran gak,lainnya
+Besok hujan nggak di Surabaya,lainnya
+Aku belum memutuskan apa apa,lainnya
+Matur nuwun mas,lainnya
+Bisa bantu kerjakan tugas matematika,lainnya
+Untuk lomba lari siang hari mending pakai apa,tanya_rekomendasi
+Minta pertimbanganmu pilih bahan yang gak bikin gerah,tanya_rekomendasi
+Jaket untuk naik gunung sebaiknya pakai jenis apa,tanya_rekomendasi
+Kalau buat panitia sering kehujanan lebih cocok yang mana,tanya_rekomendasi
+Saya bingung antara drill dan oxford pilihkan dong,tanya_rekomendasi
+Saran seragam bengkel yang tahan gesekan apa,tanya_rekomendasi
+Kain opo sing penak gawe sepedaan,tanya_rekomendasi
+Tolong bantu pilih bahan yang tidak mudah kusut,tanya_rekomendasi
+Enak mana buat kulit sensitif modal atau bamboo,tanya_rekomendasi
+Kami butuh ide produk buat suvenir reuni ada usul,tanya_rekomendasi
+Yang paling banyak diborong anak kampus apa min,tanya_terlaris
+Favorit pembeli di sini jatuh ke produk apa,tanya_terlaris
+Dalam tiga bulan terakhir item mana yang paling laku,tanya_terlaris
+Ada ranking penjualan tiap jenis kain gak,tanya_terlaris
+Kebanyakan tim futsal pesan jersey yang mana,tanya_terlaris
+Produk apa yang menduduki urutan pertama dari sisi penjualan,tanya_terlaris
+Kaos sing paling payu sing endi,tanya_terlaris
+Di antara bahan jaket mana yang paling sering dipilih pelanggan,tanya_terlaris
+Best seller kalian buat acara sekolah apa kak,tanya_terlaris
+Model kemeja mana yang peminatnya terbanyak,tanya_terlaris
+Boleh lihat daftar barang yang bisa kalian buat,tanya_produk
+Di sini melayani pembuatan topi juga kah,tanya_produk
+Selain pakaian ada aksesori untuk kartu peserta gak,tanya_produk
+Kalau khusus seragam kerja ada tipe apa aja,tanya_produk
+Minta katalog lengkap 99 Cloth dong,tanya_produk
+Konveksi ini menerima pembuatan rompi atau jaket saja,tanya_produk
+Kalian produksi tali leher ID gak ya,tanya_produk
+Ono produk opo wae nang kene,tanya_produk
+Punya lini pakaian olahraga apa saja,tanya_produk
+Yang bisa dicetak di tempat ini apa saja min,tanya_produk
+Kalau anggotanya cuma bertiga masih dilayani,tanya_minimum
+Harus genap satu lusin dulu baru boleh order,tanya_minimum
+Batas bawah kuantitas cetak kartu berapa,tanya_minimum
+Terima jahit satu baju saja untuk contoh gak,tanya_minimum
+Minimal pembelian berlaku per desain atau gabungan,tanya_minimum
+Kak ada ketentuan jumlah terkecil untuk jaket,tanya_minimum
+Pesen loro tok iso ora,tanya_minimum
+Kalo cuman 7 pcs masih bisa masuk produksi kah,tanya_minimum
+Berapa lembar paling sedikit untuk cetak sekaligus,tanya_minimum
+Apakah ada MOQ khusus pesanan bordir,tanya_minimum
+Kalau masuk hari Senin Jumat sudah jadi belum,tanya_pengerjaan
+Pembuatan 75 almamater makan waktu berapa lama,tanya_pengerjaan
+Kapan kira kira jahitannya beres,tanya_pengerjaan
+Bisa kejar deadline tanggal 17 untuk rompi,tanya_pengerjaan
+Ada layanan produksi kilat dua hari gak,tanya_pengerjaan
+Setelah ACC harus menunggu berapa minggu sampai selesai,tanya_pengerjaan
+Suwene nggawe kaos sak kelas piro dino,tanya_pengerjaan
+Berapa hari kerja yang diperlukan buat sablon saja,tanya_pengerjaan
+Bisa siap sebelum wisuda minggu depan,tanya_pengerjaan
+Estimasi rampungnya kalau pesan hari ini kapan ya,tanya_pengerjaan
+File dari Canva boleh langsung saya unggah,tanya_desain
+Posisi logo kampus bisa dipindah ke lengan kanan,tanya_desain
+Berapa kali boleh minta perubahan gambar,tanya_desain
+Kalian bisa bikinin visual depan belakang dulu gak,tanya_desain
+Kalau belum punya artwork siapa yang bantu menggambar,tanya_desain
+Apakah format vektor wajib untuk sablon,tanya_desain
+Bisa minta pratinjau sebelum saya setujui,tanya_desain
+Desaine tak gawe dewe oleh ta,tanya_desain
+Resolusi minimal file PNG untuk cetak berapa,tanya_desain
+Bagaimana mekanisme persetujuan mockup terakhir,tanya_desain
+Saya di Bandung nanti barangnya bisa sampai rumah bagaimana,tanya_pengiriman
+Kak ada layanan antar ke kos gak,tanya_pengiriman
+Bisa titip pengambilan ke teman satu tim,tanya_pengiriman
+Jasa logistik apa yang dipakai menuju Papua,tanya_pengiriman
+Minta nomor resi kalau paket sudah jalan ya,tanya_pengiriman
+Aku tinggal di luar pulau paketnya bisa lewat kapal kah,tanya_pengiriman
+Berapa ongkos kirim untuk area Sidoarjo,tanya_pengiriman
+Iso dijupuk dewe nang toko ta,tanya_pengiriman
+Bisa dipecah jadi dua alamat tujuan gak,tanya_pengiriman
+Kurir instan bisa jemput barang yang sudah jadi hari ini,tanya_pengiriman

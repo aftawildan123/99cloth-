@@ -1,0 +1,26 @@
+{
+  "waktu_utc": "2026-12-20T05:47:43.758614+00:00",
+  "endpoint": "http://127.0.0.1:18755/chat",
+  "hasil": [
+    {
+      "text": "mau pesan 30 kaos dan 20 ID Card",
+      "http": 200,
+      "produk": {
+        "KAOS": 30,
+        "ID_CARD": 20
+      },
+      "bahan_kaos": null,
+      "state": "mengumpulkan_data"
+    },
+    {
+      "text": "cotton combed",
+      "http": 200,
+      "produk": {
+        "KAOS": 30,
+        "ID_CARD": 20
+      },
+      "bahan_kaos": "COTTON_COMBED",
+      "state": "mengumpulkan_data"
+    }
+  ]
+}
