@@ -10,7 +10,7 @@ Platform web full-stack terintegrasi untuk **UMKM 99 Cloth (Cabang Surabaya)** y
 | **Backend REST API (Laravel)** | https://nine9cloth.onrender.com (`/up` untuk healthcheck) |
 | **Layanan API Chatbot** | https://capstone-1vqd.onrender.com/ (`/health` & `/docs`) |
 | **Repositori Chatbot** | https://github.com/dhnn05/Capstone |
-| **Notebook Analisis Data Science** | https://colab.research.google.com/drive/1Dppk2B_l7LegfsqaHhEs437MzFSFCos5?usp=sharing |
+| **Notebook Analisis Data Science** | https://colab.research.google.com/drive/1Dppk2B_l7LegfsqaHhEs437MzFSFCos5?usp=sharing (salinan lokal: [`data-science/`](data-science/)) |
 | **Dokumentasi API (Postman)** | [`docs/postman/`](docs/postman/) |
 
 > **Catatan Free Tier:** Layanan di Render Free Tier akan *sleep* setelah ~15 menit tidak aktif, sehingga akses pertama bisa memakan waktu **30–60 detik** untuk bangun kembali.
@@ -71,6 +71,11 @@ Platform web full-stack terintegrasi untuk **UMKM 99 Cloth (Cabang Surabaya)** y
 ├── frontend/             # React + Vite + Tailwind CSS SPA, Nginx, Dockerfile
 │   └── src/              # Pages (public & admin), components, layouts, lib
 ├── chatbot/              # Layanan/prototipe chatbot FastAPI (Python)
+├── data-science/         # Notebook EDA & dashboard Streamlit tim Data Science
+│   ├── Capstone_Asah_DS.ipynb        # Pipeline data wrangling, validasi & EDA
+│   ├── dashboard_capstone_asah_ds.py # Aplikasi dashboard analitik Streamlit
+│   ├── config.toml                   # Konfigurasi tema Streamlit (taruh di .streamlit/)
+│   └── requirements.txt              # Dependensi Python Streamlit & visualisasi
 ├── docs/postman/         # Koleksi Postman & panduan uji API
 └── docker-compose.yml    # Orkestrasi lokal (frontend, backend, mysql)
 ```
@@ -134,6 +139,22 @@ npm run dev
 ```
 
 Frontend akan berjalan di **http://localhost:5173** dan otomatis mem-proxy `/api` serta `/storage` ke `http://127.0.0.1:8000` (dapat diubah lewat env OS `VITE_API_PROXY`).
+
+### Opsi 3 — Dashboard Streamlit Tim Data Science (`data-science/`)
+
+Untuk menjalankan dashboard analitik interaktif Streamlit secara lokal:
+
+```bash
+cd data-science
+python -m pip install -r requirements.txt
+streamlit run dashboard_capstone_asah_ds.py
+```
+
+*(Opsional: salin `config.toml` ke folder `data-science/.streamlit/config.toml` agar tema warna terang biru–pink langsung aktif.)*
+
+Setelah dashboard terbuka di browser, unggah 2 file CSV yang dapat diunduh langsung dari menu **`Unduh CSV ▾`** di **Dashboard Admin (`/admin`)** (centang **`Samarkan nama pelanggan`** bila dipakai untuk pengujian/privasi):
+- `order_final.csv` (minimal kolom: `order_id`, `order_date`, `total_payment`)
+- `order_item_final.csv` (minimal kolom: `order_id`, `product_type`, `quantity`)
 
 ---
 
